@@ -1,0 +1,50 @@
+S|Eloquent|Silent/Clumsy/Fluent/Shy|C
+S|Meticulous|Careless/Careful/Rapid/Lazy|B
+S|Obsolete|Modern/Useful/Fresh/Outdated|D
+S|Frugal|Wasteful/Generous/Greedy/Thrifty|D
+S|Ameliorate|Worsen/Improve/Ignore/Destroy|B
+S|Brevity|Conciseness/Length/Delay/Courage|A
+S|Diligent|Idle/Clever/Hardworking/Honest|C
+S|Tranquil|Calm/Noisy/Stormy/Busy|A
+S|Lucid|Confusing/Clear/Hidden/Heavy|B
+S|Hostile|Friendly/Neutral/Unfriendly/Gentle|C
+S|Scrutinise|Overlook/Praise/Avoid/Examine|D
+S|Mitigate|Aggravate/Alleviate/Increase/Provoke|B
+S|Zenith|Bottom/Middle/Edge/Peak|D
+S|Prudent|Wise/Foolish/Rash/Greedy|A
+S|Ubiquitous|Rare/Hidden/Omnipresent/Ancient|C
+S|Candid|Frank/Secretive/Rude/Careless|A
+S|Benevolent|Cruel/Selfish/Kind/Angry|C
+A|Scarce|Rare/Little/Few/Plentiful|D
+A|Generous|Kind/Stingy/Noble/Liberal|B
+A|Optimistic|Pessimistic/Hopeful/Cheerful/Positive|A
+A|Arrogant|Proud/Haughty/Humble/Vain|C
+A|Expand|Grow/Contract/Spread/Enlarge|B
+A|Transparent|Clear/Thin/Lucid/Opaque|D
+A|Rigid|Stiff/Flexible/Hard/Firm|B
+A|Cautious|Careful/Wary/Prudent/Reckless|D
+A|Conceal|Hide/Cover/Reveal/Bury|C
+A|Diminish|Increase/Reduce/Lessen/Decline|A
+A|Hasty|Quick/Rushed/Deliberate/Sudden|C
+A|Barren|Fertile/Dry/Empty/Bare|A
+A|Mundane|Ordinary/Common/Routine/Extraordinary|D
+P|call off|Cancel/Visit/Shout/Telephone|A
+P|put up with|Build/Postpone/Tolerate/Hang|C
+P|look into|Glance/Admire/Ignore/Investigate|D
+P|give up|Donate/Quit/Receive/Offer|B
+P|turn down|Lower/Rotate/Reject/Switch off|C
+P|break down|Repair/Stop working/Build/Explain|B
+P|carry on|Lift/Bring/Stop/Continue|D
+P|run out of|Exhaust the supply of/Escape/Race/Visit briefly|A
+P|come across|Cross a road/Meet or find by chance/Argue/Dislike|B
+P|bring up|Fetch/Punish/Ignore/Raise|D
+P|take after|Resemble/Follow/Chase/Remove|A
+P|look down upon|Search/Observe/Despise/Admire|C
+P|set off|Prepare/Delay/Begin a journey/Arrange|C
+P|get over|Cross/Win/Visit/Recover from|D
+P|fill in|Pour/Complete/Repair/Remove|B
+P|pass away|Die/Overtake/Fail/Escape|A
+P|hold on|Grasp/Cancel/Leave/Wait|D
+P|make up for|Invent/Compensate for/Apply cosmetics to/Forget|B
+P|turn up|Arrive/Refuse/Reduce/Collapse|A
+P|look forward to|Search ahead/Avoid/Anticipate with pleasure/Fear|C
