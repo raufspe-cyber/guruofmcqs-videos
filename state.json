@@ -1,9 +1,14 @@
 {
  "next_day_to_build": 2,
- "queued_days": [
-  1
+ "queued_days": [],
+ "uploaded": [
+  {
+   "day": 1,
+   "video_id": "XHIev3Jeroo",
+   "date": "2026-12-22",
+   "subtitles": "pending (Chrome offline)"
+  }
  ],
- "uploaded": [],
  "used_items": [
   "Eloquent",
   "Meticulous",
