@@ -1,6 +1,6 @@
 # GURU OF MCQS daily English vocabulary video: runbook
 
-Goal: every day at 10:00 (Asia/Karachi) publish ONE long English-vocabulary video (50 MCQs, Urdu voice,
+Goal: every day at 20:20 (8:20 PM Asia/Karachi, changed 2026-12-23) publish ONE long English-vocabulary video (50 MCQs, Urdu voice,
 3-second countdown, correct answer turns green and is read aloud) to the YouTube channel GURU OF MCQS.
 Start date: 2026-12-21. If today (Asia/Karachi) is before 2026-12-21, do nothing and stop.
 
@@ -10,7 +10,7 @@ Start date: 2026-12-21. If today (Asia/Karachi) is before 2026-12-21, do nothing
 - Windsor free plan = 1 YouTube upload per day (resets 13:00 Karachi). Never try a 2nd upload in a day.
 - Repo (public): https://github.com/raufspe-cyber/guruofmcqs-videos (push works). Public raw URL base:
   https://raw.githubusercontent.com/raufspe-cyber/guruofmcqs-videos/main/
-- The user (Rauf) approved: public automatic publishing, English vocabulary, 50 MCQs a day, 10 AM.
+- The user (Rauf) approved: public automatic publishing, English vocabulary, 50 MCQs a day, 8:20 PM.
 - Source MCQs: https://guruofmcqs.com/english-vocabulary-set-N-mcqs/ (N=1..5), also english-vocabulary-mock-test,
   one-word-substitution, sentence-completion sections. Each MCQ is a `.q` DOM element (see "Extract").
 - state.json in repo root = progress. `used_items` = words/phrases already used. NEVER repeat any.
