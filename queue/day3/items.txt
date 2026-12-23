@@ -1,0 +1,50 @@
+S|Distinguished|Lowly/Practical/Acclaimed/Ordinary|C
+S|Withdraw|Engage/Combine/Retreat/Persevere|C
+S|Paradise|Bliss/Trivial/Display/Ghost|A
+S|Unfamiliar|Unsparing/Prodigal/Strange/Parallel|C
+S|Victorious|Champion/Unsuccessful/Failing/Losing|A
+S|Virtuoso|Waive/Voluble/Maestro/Novice|C
+S|Decapitate|Affection/Sincerity/Desolation/Behead|D
+S|Debased|Amenable/Unamenable/Corrupted/Aggrandize|C
+S|Disaster|Joy/Blessing/Tragedy/Help|C
+S|Recapitulate|Surrender/Yield/Prolong/Summarize|D
+S|Jostle|Shove/Control/Hinder/Swallow|A
+S|Release|Incarcerate/Confine/Emancipate/Hold|C
+S|Condone|Reveal/Seize/Forgive/Rejoice|C
+S|Rejoice|Conceal/Exult/Grieve/Brood|B
+S|Camouflage|Veil/Display/Open/Reveal|A
+S|Lure|Attract/Free/Push/Reject|A
+S|Dishevelled|Tidy/Clean/Neat/Untidy|D
+S|Desiccated|Dry/Drain/Clear/Fade|A
+S|Defer|Hurry/Support/Aid/Stall|D
+S|Despair|Cheer/Misery/Faith/Trust|B
+S|Disseminate|Collect/Conceal/Hide/Disperse|D
+S|Discreet|Described/Careful/Rash/Mundane|B
+S|Diplomatically|Silly/Slowly/Tactfully/Clearly|C
+S|Dregs|Cream/Power/Debris/Accoutrements|C
+S|Dreadful|Terrible/Peaceful/After Death/Wonderful|A
+S|Deprecate|Denounce/Wear and Tear/Degrade/Disapprove|A
+S|Descend|Go up/Come down/Pass on/Look into|B
+S|Deplete|Take away/Fill/Make greater/Exhaust|D
+S|Discursive|Rambling/Impolite/Neglectful/Methodical|A
+S|Dispassionate|Immortal/Sensual/Impartial/Scientific|C
+S|Dignity|Character/Level/Nobleness/Class|C
+S|Defamation|Hardship/Slander/Authoritarian/Infamy|B
+S|Contemptible|Abhorrent/Admirable/Ambiguous/Adamant|A
+S|Implacable|Magnanimous/Relentless/Compassionate/Remorseful|B
+S|Strenuous|Amicable/Formidable/Manageable/Effective|B
+S|Devoid|Entire/Lacking/Filled/Complete|B
+S|Pertinent|Living/Relevant/Unrelated/Hazardous|B
+S|Perilous|Enormous/Dangerous/Safe/Secure|B
+S|Annul|Create/Increase/Invalidate/Uphold|C
+S|Vigilant|Relentless/Powerful/Impetuous/Watchful|D
+S|Enumerate|Guess/List/Subtract/Recite|B
+S|Wreck|Remain/Damage/Substitute/Lose|B
+S|Triumph|Sorrow/Disaster/Failure/Victory|D
+S|Feign|Gross/Wicked/Pretend/Sympathy|C
+S|Staunch|Graceful/Faithful/Frightful/Joyful|B
+S|Surge|Lack/Fall/Rise/Need|C
+S|Taciturn|Phlegmatic/Talkative/Reticent/Placid|C
+S|Exalt|Challenge/Praise/Condemn/Extract|B
+S|Concise|Brief/Detailed/Lengthy/Large|A
+S|Audacious|Horrendous/Stifling/Lively/Brave|D
