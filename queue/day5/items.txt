@@ -1,0 +1,50 @@
+S|Laconic|Lengthy/Concise/Substantial/Comatose|B
+S|Arcane|Ancient/New/Simple/Mysterious|D
+S|Ornate|Dimension/Ancient/Richly decorated/Vigour|C
+S|Diaphanous|Cylindrical/Almost transparent/Complicated/Steep climb|B
+S|Comeuppance|Retribution/Lenience/Leisure/Competitive Nature|A
+S|Unscathed|Untiring/Unsociable/Unspeakable/Unharmed|D
+S|Expiation|Expansion/Atonement/Explanation/Addition|B
+S|Countervailing|Argumentative/Compensating/Crying/Complaining|B
+S|Debilitate|To outlaw/To support/To weaken/To honour|C
+S|Ferret|Steal/Search/Forget/Fight|B
+S|Reprisal|Loneliness/Retaliation/Remuneration/Pleasure|B
+S|Cavil|To complain/Limited/Rare/Gentle|A
+S|Incense|To become angry/To support someone/To become relevant/To introduce|A
+S|Attenuate|To Weaken/To Celebrate/To Store/To Swim|A
+S|Ascetic|Fashionable/Austere/Articulate/Athletic|B
+S|Secede|To stop/To arrest/To flow/To withdraw|D
+S|Proffer|To apologize/To appoint/To disappear/To offer|D
+S|Prevaricate|To evade/To work hard/To steal/To demonstrate|A
+S|Peckish|Angry/Impudent/Hungry/Smart|C
+S|Congregation|Discussion/Attention/Contraction/Meeting|D
+S|Atrocity|Difficulty/Barbarity/Shy/Gloomy|B
+S|Procrastinate|Divert/Deceive/Debase/Delay|D
+S|Rampant|Excessive/Limited/Rare/Gentle|A
+S|Dodge|Soften/Order/Avoid/Chaotic|C
+S|Monotonous|Dull/Timid/Unfriendly/Lusty|A
+S|Lethargy|Activity/Drowsy/Modest/Pleasure|B
+S|Hoodwink|Defraud/Illicit/Secret/Stare|A
+S|Ascend|Lay/Climb/Weaken/Void|B
+S|Loquacious|Talkative/Foolishness/Graceful/Entertainer|A
+S|Nefarious|Iniquitous/Purposeful/Suspicious/Beneficial|A
+S|Pernicious|Beneficial/Dangerous/Innocuous/Advantageous|B
+S|Stringent|Annoying/Revengeful/Incidental/Rigorous|D
+S|Boisterous|Clamorous/Ferocious/Fissiparous/Voluminous|A
+S|Haggard|Emaciated/Insane/Rejected/Ridicule|A
+S|Verisimilitude|Grotesque/Fantastic/Festive/Authenticity|D
+S|Conjecture|Guess/Truth/Knowledge/Bias|A
+S|Annihilate|Solve/Initiate/Destroy/Deduce|C
+S|Admonish|Irritate/Chide/Displease/Annoy|B
+S|Proficient|Adept/Pupil/Reliable/Prominent|A
+S|Tirade|Trade/Praise/Applause/Rant|D
+S|Humiliation|Elimination/Dishonour/Irritation/Damage|B
+S|Beseech|Crave/Praise/Bless/Beg|D
+S|Spurious|Veracious/True/Particular/Fake|D
+S|Apposite|Kind/Favourable/Eloquent/Appropriate|D
+S|Dwindle|Flourish/Grow/Increase/Decrease|D
+S|Persist|Resist/Leave/Quit/Persevere|D
+S|Peril|Danger/Roughness/Safety/Anger|A
+S|Prodigal|Talented/Prodigious/Enormous/Profligate|D
+S|Luxuriant|Luxury-Loving/Lovely/Meagre/Abundant|D
+S|Callous|Insensitive/Inaccurate/Inexperienced/Incredible|A
