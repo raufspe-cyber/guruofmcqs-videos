@@ -1,8 +1,6 @@
 {
  "next_day_to_build": 6,
- "queued_days": [
-  5
- ],
+ "queued_days": [],
  "uploaded": [
   {
    "day": 1,
@@ -28,6 +26,13 @@
    "date": "2026-12-25",
    "thumbnail": "set via Windsor",
    "subtitles": "MISSING - Studio page stayed blank in Chrome; upload queue/day4/video.srt manually"
+  },
+  {
+   "day": 5,
+   "video_id": "co1m3SaLGIM",
+   "date": "2026-12-26",
+   "thumbnail": "set via Windsor",
+   "subtitles": "Urdu published"
   }
  ],
  "used_items": [
