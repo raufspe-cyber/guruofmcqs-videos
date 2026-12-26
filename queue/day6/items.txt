@@ -1,0 +1,50 @@
+S|Despot|Pragmatic person/Cruel ruler/Knowledgeable historian/Leading industrialist|B
+S|Pecuniary|Pertaining to money/Pertaining to politics/Pertaining to geography/Pertaining to history|A
+S|Arable|Tolerable/Suitable for ploughing/Likeable/Ardent|B
+S|Interference|Honour/Obstruction/Fearful/Deference|B
+S|Emit|Discharge/Appear/Vomit/Disappear|A
+S|Snooze|Sleep/Snore/Dream/Relax|A
+S|August|Common/Ridiculous/Dignified/Petty|C
+S|Peculiar|Special/Strange/Ordinary/Rare|B
+S|Tenet|Belief/Provision/Perspective/View|A
+S|Livid|Furious/Lively/Mild/Timid|A
+S|Bonhomie|Irritation/Companionship/Deceit/Fickleness|B
+S|Imitate|Disregard/Mimic/Effect/Enlighten|B
+S|Commence|Complete/Conclude/Resume/Launch|D
+S|Absolute|Complete/Conditional/Partial/Limited|A
+S|Paranoid|Insignificant/Patronising/Suspicious/Remarkable|C
+S|Impeccable|Undeniable/Flawless/Displeasing/Enchanting|B
+S|Eventually|Previously/Briefly/Finally/Successfully|C
+S|Complicated|Plain/Painful/Simplified/Complex|D
+S|Delectable|Offensive/Luscious/Unpleasant/Horrible|B
+S|Dilemma|Importance/Predicament/Attraction/Fascination|B
+S|Emerge|Appear/Close/Erase/Cut|A
+S|Coerce|Enchant/Pressurize/Cajole/Leave|B
+S|Arraign|Guilty/Persecute/Attack/Accuse|D
+S|Innocuous|Malicious/Offensive/Harmless/Faultless|C
+S|Indict|Exculpate/Elude/Charge/Manifest|C
+S|Incredible|Hard To Believe/Considerable/Inconsistent/Unsatisfactory|A
+S|Spruce|Lethargy/Smart/Deserving/Eager|B
+S|Nugatory|Futile/Rupture/Rough/Tardy|A
+S|Labyrinth|Maze/Path/Skyscraper/Impasse|A
+S|Precarious|Perilous/Salubrious/Innocuous/Inoffensive|A
+S|Slick|Slippery/New/Fractions/Novice|A
+S|Quail|Assail/Approach/Tyrant/Cringe|D
+S|Buddy|Enemy/Stylist/Foe/Associate|D
+S|Sacrilege|Modification/Consecration/Blasphemy/Reverence|C
+S|Nascence|Cessation/Acrimonious/Incipience/Omega|C
+S|Pragmatic|Dreamy/Idealistic/Emotional/Practical|D
+A|Amateur|Novice/Professional/Beginner/Learner|B
+S|Happy|Sad/Angry/Joyful/Tired|C
+S|Abundant|Rare/Plentiful/Tiny/Broken|B
+A|Victory|Win/Success/Defeat/Triumph|C
+S|Enigmatic|Literate/Illiterate/Mysterious/Grumpy|C
+S|Reluctant|Eager/Unwilling/Ready/Calm|B
+S|Evident|Prominent/Seen/Observed/Quite Clear|D
+S|Soar|Fly/Sweet/Bitter/Sour|A
+S|Ridicule|Pathology/Derision/Resolute/Derivation|B
+S|Shapeless|Amoral/Amorous/Amorphous/Amortization|C
+S|Clue|Hint/Intimation/Inkling/Signal|A
+S|Support|Release/Refuse/Spine/Bolster|D
+S|Habitat|Clothed/Niche/Motion/Bent|B
+S|Mutant|Disabled/Superhuman/Flawless/Deviant|D
