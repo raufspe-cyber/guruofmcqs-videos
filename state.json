@@ -1,8 +1,6 @@
 {
  "next_day_to_build": 7,
- "queued_days": [
-  6
- ],
+ "queued_days": [],
  "uploaded": [
   {
    "day": 1,
@@ -33,6 +31,13 @@
    "day": 5,
    "video_id": "co1m3SaLGIM",
    "date": "2026-12-26",
+   "thumbnail": "set via Windsor",
+   "subtitles": "Urdu published"
+  },
+  {
+   "day": 6,
+   "video_id": "6IFpmFcCClY",
+   "date": "2026-12-27",
    "thumbnail": "set via Windsor",
    "subtitles": "Urdu published"
   }
