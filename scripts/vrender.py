@@ -3,7 +3,7 @@ exec(open('build.py').read().split("os.makedirs('slides'")[0])
 def header(d,n,total=50):
     d.rectangle([0,0,W,92],fill=(8,12,30))
     d.text((48,22),'GURU OF MCQs',font=F(EN,46),fill=(255,196,46))
-    d.text((520,34),'English Vocabulary  |  Daily',font=F(ENR,30),fill=(190,200,230))
+    d.text((520,34),(open('label.txt',encoding='utf-8').read().strip() if os.path.exists('label.txt') else 'English Vocabulary  |  Daily'),font=F(ENR,30),fill=(190,200,230))
     t=f'Q {n} / {total}'; f=F(EN,44); d.text((W-48-d.textlength(t,font=f),24),t,font=f,fill=(255,255,255))
     d.rectangle([0,92,int(W*n/total),100],fill=(255,196,46))
 S=json.load(open('script.json'))

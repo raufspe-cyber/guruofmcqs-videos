@@ -1,0 +1,702 @@
+[
+ {
+  "n": 1,
+  "en": "By roughly how much is the FBR expected to miss its Rs18.1 trillion collection target in the current fiscal year?",
+  "opts": [
+   "Rs1.5 trillion",
+   "Rs2.5 trillion",
+   "Rs3.5 trillion",
+   "Rs4.5 trillion"
+  ],
+  "k": 2,
+  "uq": "موجودہ مالی سال میں ایف بی آر اپنے 18.1 ٹریلین روپے کے وصولی ہدف سے تقریباً کتنا پیچھے رہ سکتا ہے؟",
+  "ans": "Rs3.5 trillion",
+  "full": "سوال نمبر ایک۔ موجودہ مالی سال میں ایف بی آر اپنے 18.1 ٹریلین روپے کے وصولی ہدف سے تقریباً کتنا پیچھے رہ سکتا ہے؟"
+ },
+ {
+  "n": 2,
+  "en": "Free kidney transplants were halted at the Institute of Kidney Diseases in which city after a funding cut of 58 per cent?",
+  "opts": [
+   "Lahore",
+   "Karachi",
+   "Peshawar",
+   "Quetta"
+  ],
+  "k": 2,
+  "uq": "فنڈز میں 58 فیصد کمی کے بعد انسٹیٹیوٹ آف کڈنی ڈیزیزز میں مفت گردوں کی پیوند کاری کس شہر میں روک دی گئی؟",
+  "ans": "Peshawar",
+  "full": "سوال نمبر دو۔ فنڈز میں 58 فیصد کمی کے بعد انسٹیٹیوٹ آف کڈنی ڈیزیزز میں مفت گردوں کی پیوند کاری کس شہر میں روک دی گئی؟"
+ },
+ {
+  "n": 3,
+  "en": "Pakistan proposed a direct maritime service to which Indian Ocean capital?",
+  "opts": [
+   "Colombo",
+   "Malé",
+   "Victoria",
+   "Port Louis"
+  ],
+  "k": 1,
+  "uq": "پاکستان نے بحرِ ہند کے کس دارالحکومت کے لیے براہِ راست بحری سروس کی تجویز دی؟",
+  "ans": "Malé",
+  "full": "سوال نمبر تین۔ پاکستان نے بحرِ ہند کے کس دارالحکومت کے لیے براہِ راست بحری سروس کی تجویز دی؟"
+ },
+ {
+  "n": 4,
+  "en": "Six nations, including Pakistan, warned about RSF fighters crossing into Sudan from which country?",
+  "opts": [
+   "Chad",
+   "Ethiopia",
+   "Libya",
+   "Egypt"
+  ],
+  "k": 1,
+  "uq": "پاکستان سمیت چھ ممالک نے آر ایس ایف کے جنگجوؤں کے کس ملک سے سوڈان میں داخل ہونے پر خبردار کیا؟",
+  "ans": "Ethiopia",
+  "full": "سوال نمبر چار۔ پاکستان سمیت چھ ممالک نے آر ایس ایف کے جنگجوؤں کے کس ملک سے سوڈان میں داخل ہونے پر خبردار کیا؟"
+ },
+ {
+  "n": 5,
+  "en": "Pakistan and the Asian Development Bank signed two loan agreements in December 2026 worth a combined amount of how much?",
+  "opts": [
+   "$500 million",
+   "$750 million",
+   "$1 billion",
+   "$250 million"
+  ],
+  "k": 1,
+  "uq": "دسمبر 2026 میں پاکستان اور ایشیائی ترقیاتی بینک کے درمیان دو قرض معاہدوں کی مجموعی مالیت کتنی تھی؟",
+  "ans": "$750 million",
+  "full": "سوال نمبر پانچ۔ دسمبر 2026 میں پاکستان اور ایشیائی ترقیاتی بینک کے درمیان دو قرض معاہدوں کی مجموعی مالیت کتنی تھی؟"
+ },
+ {
+  "n": 6,
+  "en": "Pakistan’s current account for November 2026 showed a deficit of about how much?",
+  "opts": [
+   "$58 million",
+   "$158 million",
+   "$358 million",
+   "$558 million"
+  ],
+  "k": 1,
+  "uq": "نومبر 2026 میں پاکستان کے کرنٹ اکاؤنٹ کا خسارہ تقریباً کتنا رہا؟",
+  "ans": "$158 million",
+  "full": "سوال نمبر چھ۔ نومبر 2026 میں پاکستان کے کرنٹ اکاؤنٹ کا خسارہ تقریباً کتنا رہا؟"
+ },
+ {
+  "n": 7,
+  "en": "In the IQAir ranking of Pakistani cities reported on 19 December 2026, which city recorded the highest AQI of 535?",
+  "opts": [
+   "Lahore",
+   "Kasur",
+   "Sahiwal",
+   "Faisalabad"
+  ],
+  "k": 1,
+  "uq": "19 دسمبر 2026 کی آئی کیو ایئر رینکنگ میں 535 اے کیو آئی کے ساتھ کس شہر کی ہوا سب سے آلودہ رہی؟",
+  "ans": "Kasur",
+  "full": "سوال نمبر سات۔ 19 دسمبر 2026 کی آئی کیو ایئر رینکنگ میں 535 اے کیو آئی کے ساتھ کس شہر کی ہوا سب سے آلودہ رہی؟"
+ },
+ {
+  "n": 8,
+  "en": "Which service did Prime Minister Shehbaz Sharif launch at Parliament House in Islamabad on 17 December 2026?",
+  "opts": [
+   "Digital passport services",
+   "Digital driving licence service",
+   "Online tax filing portal",
+   "E-birth certificate system"
+  ],
+  "k": 0,
+  "uq": "وزیرِاعظم شہباز شریف نے 17 دسمبر 2026 کو پارلیمنٹ ہاؤس اسلام آباد میں کون سی سروس شروع کی؟",
+  "ans": "Digital passport services",
+  "full": "سوال نمبر آٹھ۔ وزیرِاعظم شہباز شریف نے 17 دسمبر 2026 کو پارلیمنٹ ہاؤس اسلام آباد میں کون سی سروس شروع کی؟"
+ },
+ {
+  "n": 9,
+  "en": "By what percentage did Ogra notify a cut in the RLNG rate in December 2026?",
+  "opts": [
+   "4 percent",
+   "8 percent",
+   "12 percent",
+   "25 percent"
+  ],
+  "k": 1,
+  "uq": "دسمبر 2026 میں اوگرا نے آر ایل این جی کی قیمت میں کتنے فیصد کمی کا نوٹیفکیشن جاری کیا؟",
+  "ans": "8 percent",
+  "full": "سوال نمبر نو۔ دسمبر 2026 میں اوگرا نے آر ایل این جی کی قیمت میں کتنے فیصد کمی کا نوٹیفکیشن جاری کیا؟"
+ },
+ {
+  "n": 10,
+  "en": "Which Philippine official did an impeachment court convict of amassing unexplained wealth on 17 December 2026?",
+  "opts": [
+   "Vice President Sara Duterte",
+   "Senate President",
+   "Chief Justice",
+   "Ombudsman"
+  ],
+  "k": 0,
+  "uq": "17 دسمبر 2026 کو مواخذے کی عدالت نے فلپائن کے کس عہدیدار کو بے حساب دولت جمع کرنے کا مجرم قرار دیا؟",
+  "ans": "Vice President Sara Duterte",
+  "full": "سوال نمبر دس۔ 17 دسمبر 2026 کو مواخذے کی عدالت نے فلپائن کے کس عہدیدار کو بے حساب دولت جمع کرنے کا مجرم قرار دیا؟"
+ },
+ {
+  "n": 11,
+  "en": "According to Dawn, OGDC announced a gas and condensate discovery in which Punjab district?",
+  "opts": [
+   "Attock",
+   "Jhelum",
+   "Mianwali",
+   "Chakwal"
+  ],
+  "k": 0,
+  "uq": "ڈان کے مطابق او جی ڈی سی ایل نے پنجاب کے کس ضلع میں گیس اور کنڈنسیٹ کی دریافت کا اعلان کیا؟",
+  "ans": "Attock",
+  "full": "سوال نمبر گیارہ۔ ڈان کے مطابق او جی ڈی سی ایل نے پنجاب کے کس ضلع میں گیس اور کنڈنسیٹ کی دریافت کا اعلان کیا؟"
+ },
+ {
+  "n": 12,
+  "en": "A Notam reported by Dawn extended Pakistan’s airspace ban on Indian-registered and Indian-operated aircraft until which date?",
+  "opts": [
+   "January 10",
+   "January 24",
+   "February 7",
+   "December 31"
+  ],
+  "k": 1,
+  "uq": "ڈان کی رپورٹ کے مطابق نوٹم میں بھارتی طیاروں پر پاکستانی فضائی حدود کی پابندی کس تاریخ تک بڑھائی گئی؟",
+  "ans": "January 24",
+  "full": "سوال نمبر بارہ۔ ڈان کی رپورٹ کے مطابق نوٹم میں بھارتی طیاروں پر پاکستانی فضائی حدود کی پابندی کس تاریخ تک بڑھائی گئی؟"
+ },
+ {
+  "n": 13,
+  "en": "Which subject did the Pakistan-led resolution adopted by the UN General Assembly deal with, as reported by Dawn?",
+  "opts": [
+   "Peoples’ right to self-determination",
+   "Climate finance",
+   "Nuclear disarmament",
+   "Global trade rules"
+  ],
+  "k": 0,
+  "uq": "ڈان کے مطابق اقوامِ متحدہ کی جنرل اسمبلی میں پاکستان کی پیش کردہ قرارداد کس موضوع پر تھی؟",
+  "ans": "Peoples’ right to self-determination",
+  "full": "سوال نمبر تیرہ۔ ڈان کے مطابق اقوامِ متحدہ کی جنرل اسمبلی میں پاکستان کی پیش کردہ قرارداد کس موضوع پر تھی؟"
+ },
+ {
+  "n": 14,
+  "en": "Dawn reported that the Election Commission set nomination papers for Punjab local government polls to be accepted until which date?",
+  "opts": [
+   "December 18, 2026",
+   "December 25, 2026",
+   "January 7, 2027",
+   "February 7, 2027"
+  ],
+  "k": 0,
+  "uq": "ڈان کے مطابق الیکشن کمیشن نے پنجاب کے بلدیاتی انتخابات کے کاغذاتِ نامزدگی کس تاریخ تک وصول کرنے کا اعلان کیا؟",
+  "ans": "December 18, 2026",
+  "full": "سوال نمبر چودہ۔ ڈان کے مطابق الیکشن کمیشن نے پنجاب کے بلدیاتی انتخابات کے کاغذاتِ نامزدگی کس تاریخ تک وصول کرنے کا اعلان کیا؟"
+ },
+ {
+  "n": 15,
+  "en": "The IMF Executive Board completed which review of Pakistan’s Extended Fund Facility (EFF) programme in December 2026?",
+  "opts": [
+   "Second review",
+   "Third review",
+   "Fourth review",
+   "Fifth review"
+  ],
+  "k": 2,
+  "uq": "دسمبر 2026 میں آئی ایم ایف بورڈ نے پاکستان کے ای ایف ایف پروگرام کا کون سا جائزہ مکمل کیا؟",
+  "ans": "Fourth review",
+  "full": "سوال نمبر پندرہ۔ دسمبر 2026 میں آئی ایم ایف بورڈ نے پاکستان کے ای ایف ایف پروگرام کا کون سا جائزہ مکمل کیا؟"
+ },
+ {
+  "n": 16,
+  "en": "About how much did the IMF release immediately to Pakistan under the Resilience and Sustainability Facility (RSF) in December 2026?",
+  "opts": [
+   "$105 million",
+   "$305 million",
+   "$205 million",
+   "$1 billion"
+  ],
+  "k": 2,
+  "uq": "دسمبر 2026 میں آر ایس ایف کے تحت آئی ایم ایف نے پاکستان کو فوری طور پر تقریباً کتنی رقم جاری کی؟",
+  "ans": "$205 million",
+  "full": "سوال نمبر سولہ۔ دسمبر 2026 میں آر ایس ایف کے تحت آئی ایم ایف نے پاکستان کو فوری طور پر تقریباً کتنی رقم جاری کی؟"
+ },
+ {
+  "n": 17,
+  "en": "For which missed target did the IMF Board grant Pakistan a waiver in December 2026?",
+  "opts": [
+   "SBP net reserves floor",
+   "BISP cash transfer spending",
+   "Circular debt flow",
+   "End-June 2026 target on new tax returns"
+  ],
+  "k": 3,
+  "uq": "دسمبر 2026 میں آئی ایم ایف بورڈ نے پاکستان کو کس چھوٹے ہوئے ہدف پر رعایت دی؟",
+  "ans": "End-June 2026 target on new tax returns",
+  "full": "سوال نمبر سترہ۔ دسمبر 2026 میں آئی ایم ایف بورڈ نے پاکستان کو کس چھوٹے ہوئے ہدف پر رعایت دی؟"
+ },
+ {
+  "n": 18,
+  "en": "What is the size and length of Pakistan’s IMF Extended Fund Facility (EFF) arrangement?",
+  "opts": [
+   "$3 billion, 24 months",
+   "$7 billion, 37 months",
+   "$5.5 billion, 30 months",
+   "$8.5 billion, 48 months"
+  ],
+  "k": 1,
+  "uq": "پاکستان کے آئی ایم ایف ای ایف ایف انتظام کی رقم اور مدت کیا ہے؟",
+  "ans": "$7 billion, 37 months",
+  "full": "سوال نمبر اٹھارہ۔ پاکستان کے آئی ایم ایف ای ایف ایف انتظام کی رقم اور مدت کیا ہے؟"
+ },
+ {
+  "n": 19,
+  "en": "The Young Parliamentarians Forum signed a Letter of Intent with which programme on 16 December 2026?",
+  "opts": [
+   "Benazir Income Support Programme",
+   "Prime Minister’s Youth Programme",
+   "Ehsaas Programme",
+   "Kamyab Jawan Loan Scheme"
+  ],
+  "k": 1,
+  "uq": "16 دسمبر 2026 کو ینگ پارلیمنٹیرینز فورم نے کس پروگرام کے ساتھ لیٹر آف انٹینٹ پر دستخط کیے؟",
+  "ans": "Prime Minister’s Youth Programme",
+  "full": "سوال نمبر انیس۔ 16 دسمبر 2026 کو ینگ پارلیمنٹیرینز فورم نے کس پروگرام کے ساتھ لیٹر آف انٹینٹ پر دستخط کیے؟"
+ },
+ {
+  "n": 20,
+  "en": "A Senate bill moved on 15 December 2026 amends which 1976 law?",
+  "opts": [
+   "Seed Act",
+   "Arms Act",
+   "Customs Act",
+   "Factories Act"
+  ],
+  "k": 0,
+  "uq": "15 دسمبر 2026 کو سینیٹ میں پیش کیا گیا بل 1976 کے کس قانون میں ترمیم کرتا ہے؟",
+  "ans": "Seed Act",
+  "full": "سوال نمبر بیس۔ 15 دسمبر 2026 کو سینیٹ میں پیش کیا گیا بل 1976 کے کس قانون میں ترمیم کرتا ہے؟"
+ },
+ {
+  "n": 21,
+  "en": "What did the State Bank of Pakistan do with the policy rate on 15 December 2026?",
+  "opts": [
+   "Raised it",
+   "Cut it by 50 bps",
+   "Kept it unchanged at 12%",
+   "Kept it unchanged at 11%"
+  ],
+  "k": 2,
+  "uq": "15 دسمبر 2026 کو اسٹیٹ بینک آف پاکستان نے پالیسی ریٹ کا کیا فیصلہ کیا؟",
+  "ans": "Kept it unchanged at 12%",
+  "full": "سوال نمبر اکیس۔ 15 دسمبر 2026 کو اسٹیٹ بینک آف پاکستان نے پالیسی ریٹ کا کیا فیصلہ کیا؟"
+ },
+ {
+  "n": 22,
+  "en": "Pakistan, Iran, China and Russia stepped up diplomacy in December 2026 at a Tehran meeting on which country?",
+  "opts": [
+   "Iraq",
+   "Afghanistan",
+   "Syria",
+   "Yemen"
+  ],
+  "k": 1,
+  "uq": "دسمبر 2026 میں تہران اجلاس میں پاکستان، ایران، چین اور روس نے کس ملک کے بارے میں سفارتی کوششیں تیز کیں؟",
+  "ans": "Afghanistan",
+  "full": "سوال نمبر بائیس۔ دسمبر 2026 میں تہران اجلاس میں پاکستان، ایران، چین اور روس نے کس ملک کے بارے میں سفارتی کوششیں تیز کیں؟"
+ },
+ {
+  "n": 23,
+  "en": "After two new schemes were added, how many REIT schemes are registered in Pakistan?",
+  "opts": [
+   "30",
+   "31",
+   "33",
+   "35"
+  ],
+  "k": 2,
+  "uq": "دو نئی اسکیموں کے اضافے کے بعد پاکستان میں رجسٹرڈ ریٹ اسکیموں کی تعداد کتنی ہو گئی؟",
+  "ans": "33",
+  "full": "سوال نمبر تئیس۔ دو نئی اسکیموں کے اضافے کے بعد پاکستان میں رجسٹرڈ ریٹ اسکیموں کی تعداد کتنی ہو گئی؟"
+ },
+ {
+  "n": 24,
+  "en": "From January, quarterly BISP payments will rise to how much, according to the minister in the Senate?",
+  "opts": [
+   "Rs 12,000",
+   "Rs 15,000",
+   "Rs 18,000",
+   "Rs 20,000"
+  ],
+  "k": 2,
+  "uq": "سینیٹ میں وزیر کے مطابق جنوری سے بے نظیر انکم سپورٹ کی سہ ماہی ادائیگی بڑھ کر کتنی ہو جائے گی؟",
+  "ans": "Rs 18,000",
+  "full": "سوال نمبر چوبیس۔ سینیٹ میں وزیر کے مطابق جنوری سے بے نظیر انکم سپورٹ کی سہ ماہی ادائیگی بڑھ کر کتنی ہو جائے گی؟"
+ },
+ {
+  "n": 25,
+  "en": "Which court on Monday 14 December 2026 voided orders to expel Afghan medical students?",
+  "opts": [
+   "Supreme Court",
+   "Lahore High Court",
+   "Islamabad High Court",
+   "Sindh High Court"
+  ],
+  "k": 1,
+  "uq": "پیر 14 دسمبر 2026 کو کس عدالت نے افغان میڈیکل طلبہ کو ملک بدر کرنے کے احکامات کالعدم قرار دیے؟",
+  "ans": "Lahore High Court",
+  "full": "سوال نمبر پچیس۔ پیر 14 دسمبر 2026 کو کس عدالت نے افغان میڈیکل طلبہ کو ملک بدر کرنے کے احکامات کالعدم قرار دیے؟"
+ },
+ {
+  "n": 26,
+  "en": "Which body did Prime Minister Shehbaz Sharif chair in Peshawar on 14 December 2026 to review Khyber Pakhtunkhwa security?",
+  "opts": [
+   "National Security Committee",
+   "Council of Common Interests",
+   "Provincial apex committee",
+   "Senate committee"
+  ],
+  "k": 2,
+  "uq": "14 دسمبر 2026 کو وزیرِاعظم شہباز شریف نے پشاور میں خیبر پختونخوا کی سیکیورٹی کے جائزے کے لیے کس فورم کی صدارت کی؟",
+  "ans": "Provincial apex committee",
+  "full": "سوال نمبر چھبیس۔ 14 دسمبر 2026 کو وزیرِاعظم شہباز شریف نے پشاور میں خیبر پختونخوا کی سیکیورٹی کے جائزے کے لیے کس فورم کی صدارت کی؟"
+ },
+ {
+  "n": 27,
+  "en": "Where was the Khyber Pakhtunkhwa apex committee meeting held on 14 December 2026?",
+  "opts": [
+   "Chief Minister House",
+   "Governor House",
+   "Peshawar High Court",
+   "Provincial Assembly"
+  ],
+  "k": 1,
+  "uq": "14 دسمبر 2026 کو خیبر پختونخوا ایپکس کمیٹی کا اجلاس کہاں منعقد ہوا؟",
+  "ans": "Governor House",
+  "full": "سوال نمبر ستائیس۔ 14 دسمبر 2026 کو خیبر پختونخوا ایپکس کمیٹی کا اجلاس کہاں منعقد ہوا؟"
+ },
+ {
+  "n": 28,
+  "en": "Under the new financial assistance policy for victims of terrorism, how much is to be paid to the heirs of those martyred?",
+  "opts": [
+   "Rs1 million",
+   "Rs2.5 million",
+   "Rs5 million",
+   "Rs10 million"
+  ],
+  "k": 2,
+  "uq": "دہشت گردی کے متاثرین کی نئی مالی معاونت پالیسی کے تحت شہید ہونے والوں کے ورثا کو کتنی رقم دی جائے گی؟",
+  "ans": "Rs5 million",
+  "full": "سوال نمبر اٹھائیس۔ دہشت گردی کے متاثرین کی نئی مالی معاونت پالیسی کے تحت شہید ہونے والوں کے ورثا کو کتنی رقم دی جائے گی؟"
+ },
+ {
+  "n": 29,
+  "en": "How did large-scale manufacturing (LSM) output in October 2026 compare with a year earlier?",
+  "opts": [
+   "It fell by 1.41pc",
+   "It rose by 1.41pc",
+   "It fell by 4.14pc",
+   "It rose by 4.14pc"
+  ],
+  "k": 0,
+  "uq": "اکتوبر 2026 میں بڑی صنعتوں کی پیداوار گزشتہ سال کے مقابلے میں کیسی رہی؟",
+  "ans": "It fell by 1.41pc",
+  "full": "سوال نمبر انتیس۔ اکتوبر 2026 میں بڑی صنعتوں کی پیداوار گزشتہ سال کے مقابلے میں کیسی رہی؟"
+ },
+ {
+  "n": 30,
+  "en": "By how much did the government cut the petrol price per litre on 17 December 2026?",
+  "opts": [
+   "Rs 2",
+   "Rs 5",
+   "Rs 10",
+   "Rs 15"
+  ],
+  "k": 1,
+  "uq": "17 دسمبر 2026 کو حکومت نے پیٹرول کی قیمت فی لیٹر کتنی کم کی؟",
+  "ans": "Rs 5",
+  "full": "سوال نمبر تیس۔ 17 دسمبر 2026 کو حکومت نے پیٹرول کی قیمت فی لیٹر کتنی کم کی؟"
+ },
+ {
+  "n": 31,
+  "en": "The nation marked which anniversary of the Army Public School (APS) tragedy in December 2026?",
+  "opts": [
+   "10th anniversary",
+   "11th anniversary",
+   "12th anniversary",
+   "15th anniversary"
+  ],
+  "k": 2,
+  "uq": "دسمبر 2026 میں آرمی پبلک اسکول کے سانحے کی کون سی برسی منائی گئی؟",
+  "ans": "12th anniversary",
+  "full": "سوال نمبر اکتیس۔ دسمبر 2026 میں آرمی پبلک اسکول کے سانحے کی کون سی برسی منائی گئی؟"
+ },
+ {
+  "n": 32,
+  "en": "How many terrorists did security forces kill in an intelligence-based operation in North Waziristan, according to ISPR on 17 December 2026?",
+  "opts": [
+   "3",
+   "6",
+   "11",
+   "15"
+  ],
+  "k": 2,
+  "uq": "آئی ایس پی آر کے مطابق 17 دسمبر 2026 کو شمالی وزیرستان میں انٹیلی جنس بنیاد پر آپریشن میں کتنے دہشت گرد مارے گئے؟",
+  "ans": "11",
+  "full": "سوال نمبر بتیس۔ آئی ایس پی آر کے مطابق 17 دسمبر 2026 کو شمالی وزیرستان میں انٹیلی جنس بنیاد پر آپریشن میں کتنے دہشت گرد مارے گئے؟"
+ },
+ {
+  "n": 33,
+  "en": "The UK prime minister set out a plan in December 2026 to cut the number of members of the House of Lords by how much?",
+  "opts": [
+   "Abolish it completely",
+   "At least half",
+   "One quarter",
+   "Double it"
+  ],
+  "k": 1,
+  "uq": "دسمبر 2026 میں برطانوی وزیرِاعظم نے ہاؤس آف لارڈز کے ارکان کی تعداد کتنی کم کرنے کا منصوبہ پیش کیا؟",
+  "ans": "At least half",
+  "full": "سوال نمبر تینتیس۔ دسمبر 2026 میں برطانوی وزیرِاعظم نے ہاؤس آف لارڈز کے ارکان کی تعداد کتنی کم کرنے کا منصوبہ پیش کیا؟"
+ },
+ {
+  "n": 34,
+  "en": "Japan unveiled a record five-year military budget in December 2026 of about how many trillion yen?",
+  "opts": [
+   "36.3 trillion",
+   "46.3 trillion",
+   "56.3 trillion",
+   "66.3 trillion"
+  ],
+  "k": 3,
+  "uq": "دسمبر 2026 میں جاپان نے تقریباً کتنے ٹریلین ین کا ریکارڈ پانچ سالہ فوجی بجٹ پیش کیا؟",
+  "ans": "66.3 trillion",
+  "full": "سوال نمبر چونتیس۔ دسمبر 2026 میں جاپان نے تقریباً کتنے ٹریلین ین کا ریکارڈ پانچ سالہ فوجی بجٹ پیش کیا؟"
+ },
+ {
+  "n": 35,
+  "en": "According to Dawn on 19 December 2026, the United States approved about $6 billion in arms sales to which country?",
+  "opts": [
+   "Taiwan",
+   "Israel",
+   "Saudi Arabia",
+   "Ukraine"
+  ],
+  "k": 1,
+  "uq": "ڈان کے مطابق 19 دسمبر 2026 کو امریکا نے تقریباً 6 ارب ڈالر کے ہتھیاروں کی فروخت کی منظوری کس ملک کے لیے دی؟",
+  "ans": "Israel",
+  "full": "سوال نمبر پینتیس۔ ڈان کے مطابق 19 دسمبر 2026 کو امریکا نے تقریباً 6 ارب ڈالر کے ہتھیاروں کی فروخت کی منظوری کس ملک کے لیے دی؟"
+ },
+ {
+  "n": 36,
+  "en": "Germany’s upper house backed a review in December 2026 that could lead to a ban on which political party?",
+  "opts": [
+   "Greens",
+   "Die Linke",
+   "AfD",
+   "Free Democrats"
+  ],
+  "k": 2,
+  "uq": "دسمبر 2026 میں جرمنی کے ایوانِ بالا نے کس سیاسی جماعت پر پابندی کے امکان والے جائزے کی حمایت کی؟",
+  "ans": "AfD",
+  "full": "سوال نمبر چھتیس۔ دسمبر 2026 میں جرمنی کے ایوانِ بالا نے کس سیاسی جماعت پر پابندی کے امکان والے جائزے کی حمایت کی؟"
+ },
+ {
+  "n": 37,
+  "en": "The Trump-led Board of Peace said in December 2026 that which country will help train a new Gaza police force?",
+  "opts": [
+   "Jordan",
+   "Qatar",
+   "Turkey",
+   "Egypt"
+  ],
+  "k": 3,
+  "uq": "ٹرمپ کی سربراہی میں بورڈ آف پیس کے مطابق کون سا ملک غزہ کی نئی پولیس فورس کی تربیت میں مدد کرے گا؟",
+  "ans": "Egypt",
+  "full": "سوال نمبر سینتیس۔ ٹرمپ کی سربراہی میں بورڈ آف پیس کے مطابق کون سا ملک غزہ کی نئی پولیس فورس کی تربیت میں مدد کرے گا؟"
+ },
+ {
+  "n": 38,
+  "en": "How much did EU regulators fine TikTok on 17 December 2026 over harmful addictive designs?",
+  "opts": [
+   "EUR 191 million",
+   "EUR 1.91 billion",
+   "EUR 19.1 billion",
+   "EUR 910 million"
+  ],
+  "k": 1,
+  "uq": "17 دسمبر 2026 کو یورپی ریگولیٹرز نے نقصان دہ لت والے ڈیزائن پر ٹک ٹاک پر کتنا جرمانہ عائد کیا؟",
+  "ans": "EUR 1.91 billion",
+  "full": "سوال نمبر اڑتیس۔ 17 دسمبر 2026 کو یورپی ریگولیٹرز نے نقصان دہ لت والے ڈیزائن پر ٹک ٹاک پر کتنا جرمانہ عائد کیا؟"
+ },
+ {
+  "n": 39,
+  "en": "The US Congress voted on 17 December 2026 to override President Trump’s veto of a law to release more files related to whom?",
+  "opts": [
+   "Jeffrey Epstein",
+   "Julian Assange",
+   "Edward Snowden",
+   "Al Capone"
+  ],
+  "k": 0,
+  "uq": "17 دسمبر 2026 کو امریکی کانگریس نے کس شخص سے متعلق مزید فائلیں جاری کرنے کے قانون پر صدر ٹرمپ کا ویٹو ختم کیا؟",
+  "ans": "Jeffrey Epstein",
+  "full": "سوال نمبر انتالیس۔ 17 دسمبر 2026 کو امریکی کانگریس نے کس شخص سے متعلق مزید فائلیں جاری کرنے کے قانون پر صدر ٹرمپ کا ویٹو ختم کیا؟"
+ },
+ {
+  "n": 40,
+  "en": "The British government announced a price cap of how much per mile on long-distance anytime train tickets on 17 December 2026?",
+  "opts": [
+   "40 pence",
+   "60 pence",
+   "80 pence",
+   "1 pound"
+  ],
+  "k": 1,
+  "uq": "17 دسمبر 2026 کو برطانوی حکومت نے طویل فاصلے کے اینی ٹائم ٹرین ٹکٹوں پر فی میل کتنی حد مقرر کی؟",
+  "ans": "60 pence",
+  "full": "سوال نمبر چالیس۔ 17 دسمبر 2026 کو برطانوی حکومت نے طویل فاصلے کے اینی ٹائم ٹرین ٹکٹوں پر فی میل کتنی حد مقرر کی؟"
+ },
+ {
+  "n": 41,
+  "en": "Temporary truces between Russia and Ukraine over Christmas and the New Year will include which sea, according to Kremlin spokesman Dmitry Peskov?",
+  "opts": [
+   "Black Sea",
+   "Caspian Sea",
+   "Baltic Sea",
+   "Sea of Azov"
+  ],
+  "k": 0,
+  "uq": "کریملن کے ترجمان دمتری پیسکوف کے مطابق کرسمس اور نئے سال پر روس اور یوکرین کی عارضی جنگ بندی میں کون سا سمندر شامل ہو گا؟",
+  "ans": "Black Sea",
+  "full": "سوال نمبر اکتالیس۔ کریملن کے ترجمان دمتری پیسکوف کے مطابق کرسمس اور نئے سال پر روس اور یوکرین کی عارضی جنگ بندی میں کون سا سمندر شامل ہو گا؟"
+ },
+ {
+  "n": 42,
+  "en": "Which death anniversary of former prime minister Benazir Bhutto was observed on 27 December 2026?",
+  "opts": [
+   "17th",
+   "18th",
+   "19th",
+   "20th"
+  ],
+  "k": 2,
+  "uq": "27 دسمبر 2026 کو سابق وزیرِاعظم بے نظیر بھٹو کی کون سی برسی منائی گئی؟",
+  "ans": "19th",
+  "full": "سوال نمبر بیالیس۔ 27 دسمبر 2026 کو سابق وزیرِاعظم بے نظیر بھٹو کی کون سی برسی منائی گئی؟"
+ },
+ {
+  "n": 43,
+  "en": "The bail verdict of Shah Mahmood Qureshi in the May 9 case was reserved until which date?",
+  "opts": [
+   "3 January",
+   "8 January",
+   "15 January",
+   "22 January"
+  ],
+  "k": 1,
+  "uq": "نو مئی کیس میں شاہ محمود قریشی کی ضمانت کا فیصلہ کس تاریخ تک محفوظ کیا گیا؟",
+  "ans": "8 January",
+  "full": "سوال نمبر تینتالیس۔ نو مئی کیس میں شاہ محمود قریشی کی ضمانت کا فیصلہ کس تاریخ تک محفوظ کیا گیا؟"
+ },
+ {
+  "n": 44,
+  "en": "Through which border crossing did Sheikh Hasina’s party say she would try to enter Bangladesh?",
+  "opts": [
+   "Benapole",
+   "Wagah",
+   "Torkham",
+   "Chaman"
+  ],
+  "k": 0,
+  "uq": "شیخ حسینہ کی جماعت کے مطابق وہ کس سرحدی گزرگاہ سے بنگلہ دیش میں داخل ہونے کی کوشش کریں گی؟",
+  "ans": "Benapole",
+  "full": "سوال نمبر چوالیس۔ شیخ حسینہ کی جماعت کے مطابق وہ کس سرحدی گزرگاہ سے بنگلہ دیش میں داخل ہونے کی کوشش کریں گی؟"
+ },
+ {
+  "n": 45,
+  "en": "At least how many people died in the concert crush in Cameroon reported on 27 December 2026?",
+  "opts": [
+   "12",
+   "21",
+   "31",
+   "56"
+  ],
+  "k": 1,
+  "uq": "27 دسمبر 2026 کو کیمرون کے کنسرٹ میں بھگدڑ سے کم از کم کتنے افراد ہلاک ہوئے؟",
+  "ans": "21",
+  "full": "سوال نمبر پینتالیس۔ 27 دسمبر 2026 کو کیمرون کے کنسرٹ میں بھگدڑ سے کم از کم کتنے افراد ہلاک ہوئے؟"
+ },
+ {
+  "n": 46,
+  "en": "Chad accused which group of killing 56 of its soldiers in a five-hour battle?",
+  "opts": [
+   "Boko Haram",
+   "Al-Shabaab",
+   "Hezbollah",
+   "The Houthis"
+  ],
+  "k": 0,
+  "uq": "چاڈ نے کس گروہ پر اپنے 56 فوجیوں کو پانچ گھنٹے کی لڑائی میں مارنے کا الزام لگایا؟",
+  "ans": "Boko Haram",
+  "full": "سوال نمبر چھیالیس۔ چاڈ نے کس گروہ پر اپنے 56 فوجیوں کو پانچ گھنٹے کی لڑائی میں مارنے کا الزام لگایا؟"
+ },
+ {
+  "n": 47,
+  "en": "After the Christmas truce expired, Russia bombarded Kyiv, killing one person and injuring how many?",
+  "opts": [
+   "3",
+   "8",
+   "13",
+   "24"
+  ],
+  "k": 2,
+  "uq": "کرسمس جنگ بندی ختم ہونے کے بعد روس کی کیف پر بمباری سے ایک شخص ہلاک اور کتنے زخمی ہوئے؟",
+  "ans": "13",
+  "full": "سوال نمبر سینتالیس۔ کرسمس جنگ بندی ختم ہونے کے بعد روس کی کیف پر بمباری سے ایک شخص ہلاک اور کتنے زخمی ہوئے؟"
+ },
+ {
+  "n": 48,
+  "en": "The Express Tribune reported that Italy banned social media use for children below what age?",
+  "opts": [
+   "Under 13",
+   "Under 16",
+   "Under 18",
+   "Under 10"
+  ],
+  "k": 0,
+  "uq": "ایکسپریس ٹریبیون کے مطابق اٹلی نے کتنی عمر سے کم بچوں کے لیے سوشل میڈیا پر پابندی لگائی؟",
+  "ans": "Under 13",
+  "full": "سوال نمبر اڑتالیس۔ ایکسپریس ٹریبیون کے مطابق اٹلی نے کتنی عمر سے کم بچوں کے لیے سوشل میڈیا پر پابندی لگائی؟"
+ },
+ {
+  "n": 49,
+  "en": "After the December 2026 approval, total disbursements under the EFF and RSF arrangements reached about how much?",
+  "opts": [
+   "$3 billion",
+   "$6 billion",
+   "$4.5 billion",
+   "$8 billion"
+  ],
+  "k": 1,
+  "uq": "دسمبر 2026 کی منظوری کے بعد ای ایف ایف اور آر ایس ایف کے تحت مجموعی ادائیگیاں تقریباً کتنی ہو گئیں؟",
+  "ans": "$6 billion",
+  "full": "سوال نمبر انچاس۔ دسمبر 2026 کی منظوری کے بعد ای ایف ایف اور آر ایس ایف کے تحت مجموعی ادائیگیاں تقریباً کتنی ہو گئیں؟"
+ },
+ {
+  "n": 50,
+  "en": "Dawn reported on 16 December 2026 that the Prime Minister formed a high-level committee on what subject?",
+  "opts": [
+   "Devolution of ministries",
+   "Electoral reforms",
+   "Tax reforms",
+   "Privatisation"
+  ],
+  "k": 0,
+  "uq": "ڈان کے مطابق 16 دسمبر 2026 کو وزیرِاعظم نے کس موضوع پر اعلیٰ سطحی کمیٹی قائم کی؟",
+  "ans": "Devolution of ministries",
+  "full": "سوال نمبر پچاس۔ ڈان کے مطابق 16 دسمبر 2026 کو وزیرِاعظم نے کس موضوع پر اعلیٰ سطحی کمیٹی قائم کی؟"
+ }
+]

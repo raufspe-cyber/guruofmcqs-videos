@@ -1,0 +1,58 @@
+[
+ {
+  "n": 1,
+  "en": "What raise did the Prime Minister announce for police in the other districts of Khyber Pakhtunkhwa?",
+  "opts": [
+   "10 percent",
+   "20 percent",
+   "30 percent",
+   "40 percent"
+  ],
+  "k": 3,
+  "uq": "وزیرِاعظم نے خیبر پختونخوا کے باقی اضلاع کی پولیس کے لیے کتنے اضافے کا اعلان کیا؟",
+  "ans": "40 percent",
+  "full": "سوال نمبر ایک۔ وزیرِاعظم نے خیبر پختونخوا کے باقی اضلاع کی پولیس کے لیے کتنے اضافے کا اعلان کیا؟"
+ },
+ {
+  "n": 2,
+  "en": "What was the new price per litre of high-speed diesel after the Rs4 cut announced on 11 December 2026?",
+  "opts": [
+   "Rs313",
+   "Rs322",
+   "Rs328",
+   "Rs337"
+  ],
+  "k": 2,
+  "uq": "11 دسمبر 2026 کو چار روپے کمی کے بعد ہائی اسپیڈ ڈیزل کی نئی قیمت فی لیٹر کیا ہو گئی؟",
+  "ans": "Rs328",
+  "full": "سوال نمبر دو۔ 11 دسمبر 2026 کو چار روپے کمی کے بعد ہائی اسپیڈ ڈیزل کی نئی قیمت فی لیٹر کیا ہو گئی؟"
+ },
+ {
+  "n": 3,
+  "en": "Who replaced Benjamin Netanyahu as Israel’s prime minister in December 2026?",
+  "opts": [
+   "Avigdor Liberman",
+   "Gadi Eisenkot",
+   "Yair Golan",
+   "Naftali Bennett"
+  ],
+  "k": 1,
+  "uq": "دسمبر 2026 میں اسرائیل کے وزیرِاعظم کے طور پر بنیامین نیتن یاہو کی جگہ کس نے لی؟",
+  "ans": "Gadi Eisenkot",
+  "full": "سوال نمبر تین۔ دسمبر 2026 میں اسرائیل کے وزیرِاعظم کے طور پر بنیامین نیتن یاہو کی جگہ کس نے لی؟"
+ },
+ {
+  "n": 4,
+  "en": "Who became world chess champion by defeating India’s Gukesh Dommaraju 7.5-5.5 in Geneva?",
+  "opts": [
+   "Javokhir Sindarov",
+   "Nodirbek Abdusattorov",
+   "Fabiano Caruana",
+   "Ding Liren"
+  ],
+  "k": 0,
+  "uq": "جنیوا میں بھارت کے گوکیش ڈومّاراجو کو ساڑھے سات کے مقابلے میں ساڑھے پانچ سے ہرا کر کون عالمی شطرنج چیمپئن بنا؟",
+  "ans": "Javokhir Sindarov",
+  "full": "سوال نمبر چار۔ جنیوا میں بھارت کے گوکیش ڈومّاراجو کو ساڑھے سات کے مقابلے میں ساڑھے پانچ سے ہرا کر کون عالمی شطرنج چیمپئن بنا؟"
+ }
+]
