@@ -1,7 +1,8 @@
 {
- "next_day_to_build": 10,
+ "next_day_to_build": 11,
  "queued_days": [
-  9
+  9,
+  10
  ],
  "uploaded": [
   {
@@ -414,9 +415,10 @@
  "source_notes": "Day1 used Set1 (17 synonyms, 13 antonyms) + Set2 phrasal verbs (indices 22-41). Set2 spelling items 2-21 and analogies 42-49 are skipped (cannot be voiced). Day2 used Set3 indices 0-61 region (50 synonyms, skipped Barren/Creditable/Small/Support/Simple/Subtle etc.). Day3 used Set3 tail (unused words from indices ~55-92) + Set4 indices 0-39 region (27 synonyms). Day4 used Set4 unused synonyms from indices 36-92 (27+16) plus Set5 indices 0-13 (8 synonyms); Rendezvous included. Next: continue Set5 from index 14 (skipped Spruce, Wasteful, Nugatory, Forswear, Labyrinth, Precarious so far). Day6 used remaining Set5 synonyms (idx 14-91 unused ones + Spruce/Nugatory/Labyrinth/Precarious) plus 20 items from english-vocabulary-mock-test (Slick..Mutant). Set 5 and mock test are now mostly exhausted: for Day7 use other sections (one-word-substitution / sentence-completion pages) or remaining unused words from Sets 3-4 (skipped ones). Day7 used 50 leftover S/A items from Sets 1-5 + mock test (Vivid..Nark). Remaining unused S/A leftovers are few (Delectation/Debenture/Fiscal/Grip/Rosette/Epaulette etc.); Day8 should use one-word-substitution/sentence-completion/idiom pages (needs a new template) or build one.",
  "day_kinds": {
   "8": "long-ca",
-  "9": "short-ca"
+  "9": "short-ca",
+  "10": "long-ca"
  },
- "next_kind_to_build": "long-ca",
+ "next_kind_to_build": "short-ca",
  "plan": "From Day 8 on: CURRENT AFFAIRS only (Pakistan + international), no more vocabulary. ONE upload per day, alternating: long video (50 MCQs, ~14 min) one day, short (4 MCQs, <60 s vertical) the next. Day 8 long, Day 9 short, Day 10 long, ...",
  "used_ca": [
   "by roughly how much is the fbr expected to miss its rs18.1 trillion co",
@@ -472,6 +474,56 @@
   "what raise did the prime minister announce for police in the other dis",
   "what was the new price per litre of high-speed diesel after the rs4 cu",
   "who replaced benjamin netanyahu as israel’s prime minister in december",
-  "who became world chess champion by defeating india’s gukesh dommaraju "
+  "who became world chess champion by defeating india’s gukesh dommaraju ",
+  "pakistan’s headline cpi inflation for november 2026, reported by the p",
+  "pakistan’s imf resilience and sustainability facility (rsf) under revi",
+  "the state bank’s committee designed the new currency notes after consu",
+  "where did pakistan win the second test against sri lanka on 20 novembe",
+  "at its monetary policy meeting on 14 september 2026, the state bank of",
+  "how many polio cases has pakistan reported in 2026 so far, after the b",
+  "from which date did sindh announce winter holidays for schools, as rep",
+  "who is the president of iran who met pm shehbaz sharif in tehran on 4 ",
+  "who is pakistan’s chief election commissioner, as quoted by dawn on 4 ",
+  "in how many districts is the ecp’s inclusive voter registration campai",
+  "to what age has the minimum legal age of marriage been raised in all p",
+  "prime minister shehbaz sharif travelled to which country for the eco s",
+  "pakistan and russia aim to reach how much in bilateral trade by 2030, ",
+  "which country conferred its highest military award on pakistan’s naval",
+  "pakistan’s envoy at the un security council on 2 dec 2026 reaffirmed s",
+  "which yemeni city was described by pakistan’s envoy as being under a h",
+  "the us treasury clarified that its proposed action against ubl is limi",
+  "at which ground in dominica did west indies women beat pakistan by thr",
+  "about how long is the rail route of pakistan’s first planned cargo tra",
+  "which agency arrested the “most-wanted” woman human trafficker in isla",
+  "at the 2026 united nations water conference in abu dhabi, pakistan cal",
+  "how many red notices did interpol pakistan issue in 2026, a record acc",
+  "the adb raised pakistan’s fy2027 inflation forecast to what level?",
+  "what share of ipsos respondents in pakistan expected their personal fi",
+  "under which british scheme did ministers discuss helping more pakistan",
+  "what was pakistan’s year-on-year short-term inflation (spi) for the we",
+  "which us official did finance minister aurangzeb meet during his decem",
+  "cop31 began on which date in november 2026?",
+  "in which city did xi jinping and donald trump hold their summit in lat",
+  "which chinese city is hosting the apec summit in november 2026?",
+  "which country holds the presidency of the g20 in 2026 and hosts its su",
+  "which team won the fifa world cup 2026, whose final was played on 19 j",
+  "which team was the runner-up in the fifa world cup 2026 final?",
+  "the fifa world cup 2026 was jointly hosted by which three countries?",
+  "how many fifa world cup titles does spain have after winning in july 2",
+  "the 2026 nobel prize in economic sciences, announced on 12 october 202",
+  "which eco summit was held in tehran, as reported on 4 dec 2026?",
+  "by how much did the gender gap in electoral rolls narrow in 2026, acco",
+  "yemeni forces hit houthi positions in which city with 12 air raids, as",
+  "who is the secretary general of the economic cooperation organization ",
+  "about how much was eco intra-regional trade over the past year, accord",
+  "by which year do eco member states aim to double intra-regional trade?",
+  "which organisation reported a 12% drop in terrorist attacks in novembe",
+  "which belgian prime minister resigned in december 2026 after his coali",
+  "what was the name of the cyclone that struck the maldives on 11 decemb",
+  "iraq’s national museum, reopened in december 2026, displays a clay tab",
+  "in which city was kingdom tower damaged in a houthi attack, according ",
+  "reko diq, in the news after the december 2026 attack, is mainly a proj",
+  "the adb left india’s fy2027 growth forecast unchanged at what rate?",
+  "airshow china 2026, where saudi arabia set up a pavilion, runs from 7 "
  ]
 }

@@ -1,0 +1,702 @@
+[
+ {
+  "n": 1,
+  "en": "Pakistan’s headline CPI inflation for November 2026, reported by the PBS on 1 December 2026, was about:",
+  "opts": [
+   "8.6%",
+   "9.7%",
+   "10.4%",
+   "6.1%"
+  ],
+  "k": 1,
+  "uq": "یکم دسمبر دو ہزار چھبیس کو پی بی ایس کی رپورٹ کے مطابق نومبر میں پاکستان کی مجموعی مہنگائی کی شرح تقریباً کتنی رہی؟",
+  "ans": "9.7%",
+  "full": "سوال نمبر ایک۔ یکم دسمبر دو ہزار چھبیس کو پی بی ایس کی رپورٹ کے مطابق نومبر میں پاکستان کی مجموعی مہنگائی کی شرح تقریباً کتنی رہی؟"
+ },
+ {
+  "n": 2,
+  "en": "Pakistan’s IMF Resilience and Sustainability Facility (RSF) under review in December 2026 is worth about:",
+  "opts": [
+   "$1.0 billion",
+   "$1.4 billion",
+   "$2.0 billion",
+   "$7.0 billion"
+  ],
+  "k": 1,
+  "uq": "دسمبر دو ہزار چھبیس میں زیرِ جائزہ آئی ایم ایف کی ریزیلینس اینڈ سسٹین ایبلٹی فیسیلٹی تقریباً کتنی مالیت کی ہے؟",
+  "ans": "$1.4 billion",
+  "full": "سوال نمبر دو۔ دسمبر دو ہزار چھبیس میں زیرِ جائزہ آئی ایم ایف کی ریزیلینس اینڈ سسٹین ایبلٹی فیسیلٹی تقریباً کتنی مالیت کی ہے؟"
+ },
+ {
+  "n": 3,
+  "en": "The State Bank’s committee designed the new currency notes after consulting which institution?",
+  "opts": [
+   "National College of Arts, Lahore",
+   "LUMS",
+   "IBA Karachi",
+   "University of the Punjab"
+  ],
+  "k": 0,
+  "uq": "اسٹیٹ بینک کی کمیٹی نے نئے کرنسی نوٹ کس ادارے سے مشاورت کے بعد ڈیزائن کیے؟",
+  "ans": "National College of Arts, Lahore",
+  "full": "سوال نمبر تین۔ اسٹیٹ بینک کی کمیٹی نے نئے کرنسی نوٹ کس ادارے سے مشاورت کے بعد ڈیزائن کیے؟"
+ },
+ {
+  "n": 4,
+  "en": "Where did Pakistan win the second Test against Sri Lanka on 20 November 2026?",
+  "opts": [
+   "Karachi",
+   "Lahore",
+   "Rawalpindi",
+   "Multan"
+  ],
+  "k": 2,
+  "uq": "بیس نومبر دو ہزار چھبیس کو پاکستان نے سری لنکا کے خلاف دوسرا ٹیسٹ کہاں جیتا؟",
+  "ans": "Rawalpindi",
+  "full": "سوال نمبر چار۔ بیس نومبر دو ہزار چھبیس کو پاکستان نے سری لنکا کے خلاف دوسرا ٹیسٹ کہاں جیتا؟"
+ },
+ {
+  "n": 5,
+  "en": "At its monetary policy meeting on 14 September 2026, the State Bank of Pakistan kept its policy rate unchanged at what level?",
+  "opts": [
+   "10.5%",
+   "11.0%",
+   "11.5%",
+   "12.0%"
+  ],
+  "k": 2,
+  "uq": "چودہ ستمبر دو ہزار چھبیس کی مانیٹری پالیسی میں اسٹیٹ بینک نے شرحِ سود کتنی برقرار رکھی؟",
+  "ans": "11.5%",
+  "full": "سوال نمبر پانچ۔ چودہ ستمبر دو ہزار چھبیس کی مانیٹری پالیسی میں اسٹیٹ بینک نے شرحِ سود کتنی برقرار رکھی؟"
+ },
+ {
+  "n": 6,
+  "en": "How many polio cases has Pakistan reported in 2026 so far, after the Bannu case reported by Dawn on 4 Dec 2026?",
+  "opts": [
+   "12",
+   "8",
+   "10",
+   "14"
+  ],
+  "k": 0,
+  "uq": "بنوں کے کیس کے بعد چار دسمبر دو ہزار چھبیس تک پاکستان میں اس سال پولیو کے کتنے کیس رپورٹ ہوئے؟",
+  "ans": "12",
+  "full": "سوال نمبر چھ۔ بنوں کے کیس کے بعد چار دسمبر دو ہزار چھبیس تک پاکستان میں اس سال پولیو کے کتنے کیس رپورٹ ہوئے؟"
+ },
+ {
+  "n": 7,
+  "en": "From which date did Sindh announce winter holidays for schools, as reported by Dawn on 4 Dec 2026?",
+  "opts": [
+   "15 December",
+   "19 December",
+   "24 December",
+   "1 January"
+  ],
+  "k": 1,
+  "uq": "ڈان کے مطابق سندھ نے اسکولوں میں سرمائی تعطیلات کس تاریخ سے شروع کرنے کا اعلان کیا؟",
+  "ans": "19 December",
+  "full": "سوال نمبر سات۔ ڈان کے مطابق سندھ نے اسکولوں میں سرمائی تعطیلات کس تاریخ سے شروع کرنے کا اعلان کیا؟"
+ },
+ {
+  "n": 8,
+  "en": "Who is the President of Iran who met PM Shehbaz Sharif in Tehran on 4 Dec 2026?",
+  "opts": [
+   "Masoud Pezeshkian",
+   "Hassan Rouhani",
+   "Ebrahim Raisi",
+   "Ali Khamenei"
+  ],
+  "k": 0,
+  "uq": "چار دسمبر دو ہزار چھبیس کو تہران میں وزیرِ اعظم شہباز شریف سے ملاقات کرنے والے ایرانی صدر کون ہیں؟",
+  "ans": "Masoud Pezeshkian",
+  "full": "سوال نمبر آٹھ۔ چار دسمبر دو ہزار چھبیس کو تہران میں وزیرِ اعظم شہباز شریف سے ملاقات کرنے والے ایرانی صدر کون ہیں؟"
+ },
+ {
+  "n": 9,
+  "en": "Who is Pakistan’s Chief Election Commissioner, as quoted by Dawn on 4 Dec 2026?",
+  "opts": [
+   "Sultan Raja",
+   "Qazi Faez Isa",
+   "Sikandar Raja",
+   "Yahya Afridi"
+  ],
+  "k": 2,
+  "uq": "ڈان کے حوالے سے پاکستان کے چیف الیکشن کمشنر کون ہیں؟",
+  "ans": "Sikandar Raja",
+  "full": "سوال نمبر نو۔ ڈان کے حوالے سے پاکستان کے چیف الیکشن کمشنر کون ہیں؟"
+ },
+ {
+  "n": 10,
+  "en": "In how many districts is the ECP’s inclusive voter registration campaign under way, according to Dawn (4 Dec 2026)?",
+  "opts": [
+   "63",
+   "36",
+   "46",
+   "73"
+  ],
+  "k": 0,
+  "uq": "الیکشن کمیشن کی ووٹر رجسٹریشن مہم کتنے اضلاع میں جاری ہے؟",
+  "ans": "63",
+  "full": "سوال نمبر دس۔ الیکشن کمیشن کی ووٹر رجسٹریشن مہم کتنے اضلاع میں جاری ہے؟"
+ },
+ {
+  "n": 11,
+  "en": "To what age has the minimum legal age of marriage been raised in all provinces except Khyber Pakhtunkhwa, as reported by Dawn on 4 Dec 2026?",
+  "opts": [
+   "16 years",
+   "17 years",
+   "21 years",
+   "18 years"
+  ],
+  "k": 3,
+  "uq": "خیبر پختونخوا کے سوا تمام صوبوں میں شادی کی کم از کم قانونی عمر کتنی کر دی گئی ہے؟",
+  "ans": "18 years",
+  "full": "سوال نمبر گیارہ۔ خیبر پختونخوا کے سوا تمام صوبوں میں شادی کی کم از کم قانونی عمر کتنی کر دی گئی ہے؟"
+ },
+ {
+  "n": 12,
+  "en": "Prime Minister Shehbaz Sharif travelled to which country for the ECO summit, as reported by Dawn on 3 Dec 2026?",
+  "opts": [
+   "Iran",
+   "Turkiye",
+   "Azerbaijan",
+   "Uzbekistan"
+  ],
+  "k": 0,
+  "uq": "وزیرِ اعظم شہباز شریف ای سی او سربراہی اجلاس کے لیے کس ملک گئے؟",
+  "ans": "Iran",
+  "full": "سوال نمبر بارہ۔ وزیرِ اعظم شہباز شریف ای سی او سربراہی اجلاس کے لیے کس ملک گئے؟"
+ },
+ {
+  "n": 13,
+  "en": "Pakistan and Russia aim to reach how much in bilateral trade by 2030, as reported by Dawn?",
+  "opts": [
+   "$1 billion",
+   "$2 billion",
+   "$10 billion",
+   "$5 billion"
+  ],
+  "k": 3,
+  "uq": "پاکستان اور روس دو ہزار تیس تک دوطرفہ تجارت کتنی کرنا چاہتے ہیں؟",
+  "ans": "$5 billion",
+  "full": "سوال نمبر تیرہ۔ پاکستان اور روس دو ہزار تیس تک دوطرفہ تجارت کتنی کرنا چاہتے ہیں؟"
+ },
+ {
+  "n": 14,
+  "en": "Which country conferred its highest military award on Pakistan’s naval chief, according to ISPR (Dawn, 3 Dec 2026)?",
+  "opts": [
+   "Turkiye",
+   "China",
+   "Saudi Arabia",
+   "Qatar"
+  ],
+  "k": 2,
+  "uq": "کس ملک نے پاکستان کے نیول چیف کو اپنا اعلیٰ ترین فوجی اعزاز دیا؟",
+  "ans": "Saudi Arabia",
+  "full": "سوال نمبر چودہ۔ کس ملک نے پاکستان کے نیول چیف کو اپنا اعلیٰ ترین فوجی اعزاز دیا؟"
+ },
+ {
+  "n": 15,
+  "en": "Pakistan’s envoy at the UN Security Council on 2 Dec 2026 reaffirmed solidarity with Saudi Arabia and sought peace in which country?",
+  "opts": [
+   "Syria",
+   "Yemen",
+   "Sudan",
+   "Libya"
+  ],
+  "k": 1,
+  "uq": "اقوامِ متحدہ سلامتی کونسل میں پاکستانی مندوب نے سعودی عرب سے یکجہتی کے ساتھ کس ملک میں امن کی اپیل کی؟",
+  "ans": "Yemen",
+  "full": "سوال نمبر پندرہ۔ اقوامِ متحدہ سلامتی کونسل میں پاکستانی مندوب نے سعودی عرب سے یکجہتی کے ساتھ کس ملک میں امن کی اپیل کی؟"
+ },
+ {
+  "n": 16,
+  "en": "Which Yemeni city was described by Pakistan’s envoy as being under a Houthi siege?",
+  "opts": [
+   "Taiz",
+   "Aden",
+   "Sanaa",
+   "Marib"
+  ],
+  "k": 0,
+  "uq": "پاکستانی مندوب کے مطابق یمن کا کون سا شہر حوثیوں کے محاصرے میں ہے؟",
+  "ans": "Taiz",
+  "full": "سوال نمبر سولہ۔ پاکستانی مندوب کے مطابق یمن کا کون سا شہر حوثیوں کے محاصرے میں ہے؟"
+ },
+ {
+  "n": 17,
+  "en": "The US Treasury clarified that its proposed action against UBL is limited to which operations?",
+  "opts": [
+   "UAE operations",
+   "Pakistani operations",
+   "Saudi operations",
+   "London operations"
+  ],
+  "k": 0,
+  "uq": "امریکی ٹریژری نے وضاحت کی کہ یو بی ایل کے خلاف مجوزہ کارروائی صرف کن آپریشنز تک محدود ہے؟",
+  "ans": "UAE operations",
+  "full": "سوال نمبر سترہ۔ امریکی ٹریژری نے وضاحت کی کہ یو بی ایل کے خلاف مجوزہ کارروائی صرف کن آپریشنز تک محدود ہے؟"
+ },
+ {
+  "n": 18,
+  "en": "At which ground in Dominica did West Indies women beat Pakistan by three wickets to win the T20I series 2-1 in December 2026?",
+  "opts": [
+   "Kensington Oval",
+   "Windsor Park",
+   "Sabina Park",
+   "Providence Stadium"
+  ],
+  "k": 1,
+  "uq": "ڈومینیکا کے کس میدان میں ویسٹ انڈیز ویمنز نے پاکستان کو تین وکٹوں سے ہرا کر ٹی ٹوئنٹی سیریز دو ایک سے جیتی؟",
+  "ans": "Windsor Park",
+  "full": "سوال نمبر اٹھارہ۔ ڈومینیکا کے کس میدان میں ویسٹ انڈیز ویمنز نے پاکستان کو تین وکٹوں سے ہرا کر ٹی ٹوئنٹی سیریز دو ایک سے جیتی؟"
+ },
+ {
+  "n": 19,
+  "en": "About how long is the rail route of Pakistan’s first planned cargo train service to Russia?",
+  "opts": [
+   "4,250 km",
+   "7,508 km",
+   "9,120 km",
+   "11,300 km"
+  ],
+  "k": 1,
+  "uq": "پاکستان سے روس جانے والی پہلی مجوزہ کارگو ٹرین کا ریل راستہ تقریباً کتنا طویل ہے؟",
+  "ans": "7,508 km",
+  "full": "سوال نمبر انیس۔ پاکستان سے روس جانے والی پہلی مجوزہ کارگو ٹرین کا ریل راستہ تقریباً کتنا طویل ہے؟"
+ },
+ {
+  "n": 20,
+  "en": "Which agency arrested the “most-wanted” woman human trafficker in Islamabad, as reported by Dawn on 9 December 2026?",
+  "opts": [
+   "Anti-Narcotics Force",
+   "NAB",
+   "FIA",
+   "FBR"
+  ],
+  "k": 2,
+  "uq": "اسلام آباد میں مطلوب ترین خاتون انسانی اسمگلر کو کس ادارے نے گرفتار کیا؟",
+  "ans": "FIA",
+  "full": "سوال نمبر بیس۔ اسلام آباد میں مطلوب ترین خاتون انسانی اسمگلر کو کس ادارے نے گرفتار کیا؟"
+ },
+ {
+  "n": 21,
+  "en": "At the 2026 United Nations Water Conference in Abu Dhabi, Pakistan called India a “serial violator” of international law over which treaty?",
+  "opts": [
+   "Tashkent Declaration",
+   "Indus Waters Treaty",
+   "Ganges Water Sharing Treaty",
+   "Simla Agreement"
+  ],
+  "k": 1,
+  "uq": "ابوظہبی میں اقوامِ متحدہ کی آبی کانفرنس میں پاکستان نے بھارت کو کس معاہدے پر بین الاقوامی قانون کی خلاف ورزی کرنے والا قرار دیا؟",
+  "ans": "Indus Waters Treaty",
+  "full": "سوال نمبر اکیس۔ ابوظہبی میں اقوامِ متحدہ کی آبی کانفرنس میں پاکستان نے بھارت کو کس معاہدے پر بین الاقوامی قانون کی خلاف ورزی کرنے والا قرار دیا؟"
+ },
+ {
+  "n": 22,
+  "en": "How many red notices did Interpol Pakistan issue in 2026, a record according to the FIA?",
+  "opts": [
+   "446",
+   "646",
+   "346",
+   "546"
+  ],
+  "k": 3,
+  "uq": "ایف آئی اے کے مطابق انٹرپول پاکستان نے دو ہزار چھبیس میں ریکارڈ کتنے ریڈ نوٹس جاری کیے؟",
+  "ans": "546",
+  "full": "سوال نمبر بائیس۔ ایف آئی اے کے مطابق انٹرپول پاکستان نے دو ہزار چھبیس میں ریکارڈ کتنے ریڈ نوٹس جاری کیے؟"
+ },
+ {
+  "n": 23,
+  "en": "The ADB raised Pakistan’s FY2027 inflation forecast to what level?",
+  "opts": [
+   "6.5%",
+   "9.0%",
+   "12%",
+   "8.3%"
+  ],
+  "k": 1,
+  "uq": "اے ڈی بی نے پاکستان کے لیے مالی سال دو ہزار ستائیس کی مہنگائی کا تخمینہ بڑھا کر کتنا کر دیا؟",
+  "ans": "9.0%",
+  "full": "سوال نمبر تئیس۔ اے ڈی بی نے پاکستان کے لیے مالی سال دو ہزار ستائیس کی مہنگائی کا تخمینہ بڑھا کر کتنا کر دیا؟"
+ },
+ {
+  "n": 24,
+  "en": "What share of Ipsos respondents in Pakistan expected their personal finances to worsen over the next six months?",
+  "opts": [
+   "38%",
+   "12%",
+   "68%",
+   "50%"
+  ],
+  "k": 2,
+  "uq": "ایپسوس کے سروے میں پاکستان کے کتنے فیصد افراد نے اگلے چھ ماہ میں اپنی مالی حالت بگڑنے کی توقع ظاہر کی؟",
+  "ans": "68%",
+  "full": "سوال نمبر چوبیس۔ ایپسوس کے سروے میں پاکستان کے کتنے فیصد افراد نے اگلے چھ ماہ میں اپنی مالی حالت بگڑنے کی توقع ظاہر کی؟"
+ },
+ {
+  "n": 25,
+  "en": "Under which British scheme did ministers discuss helping more Pakistani exporters use tariff preferences?",
+  "opts": [
+   "Global Tariff Pact",
+   "Commonwealth Free Trade Scheme",
+   "Generalised System of Preferences Plus",
+   "Developing Countries Trading Scheme (DCTS)"
+  ],
+  "k": 3,
+  "uq": "برطانیہ کی کس اسکیم کے تحت پاکستانی برآمدکنندگان کو ٹیرف رعایت دلوانے پر بات ہوئی؟",
+  "ans": "Developing Countries Trading Scheme (DCTS)",
+  "full": "سوال نمبر پچیس۔ برطانیہ کی کس اسکیم کے تحت پاکستانی برآمدکنندگان کو ٹیرف رعایت دلوانے پر بات ہوئی؟"
+ },
+ {
+  "n": 26,
+  "en": "What was Pakistan’s year-on-year short-term inflation (SPI) for the week ending 10 December 2026?",
+  "opts": [
+   "9.78%",
+   "10.41%",
+   "11.21%",
+   "8.98%"
+  ],
+  "k": 0,
+  "uq": "دس دسمبر کو ختم ہونے والے ہفتے میں پاکستان کی سالانہ بنیاد پر حساس قیمتوں کی مہنگائی کتنی رہی؟",
+  "ans": "9.78%",
+  "full": "سوال نمبر چھبیس۔ دس دسمبر کو ختم ہونے والے ہفتے میں پاکستان کی سالانہ بنیاد پر حساس قیمتوں کی مہنگائی کتنی رہی؟"
+ },
+ {
+  "n": 27,
+  "en": "Which US official did Finance Minister Aurangzeb meet during his December 2026 Washington visit?",
+  "opts": [
+   "Marco Rubio",
+   "Howard Lutnick",
+   "Scott Bessent",
+   "Jamieson Greer"
+  ],
+  "k": 2,
+  "uq": "وزیرِ خزانہ اورنگزیب نے دسمبر میں واشنگٹن کے دورے میں کس امریکی عہدیدار سے ملاقات کی؟",
+  "ans": "Scott Bessent",
+  "full": "سوال نمبر ستائیس۔ وزیرِ خزانہ اورنگزیب نے دسمبر میں واشنگٹن کے دورے میں کس امریکی عہدیدار سے ملاقات کی؟"
+ },
+ {
+  "n": 28,
+  "en": "COP31 began on which date in November 2026?",
+  "opts": [
+   "1 November",
+   "9 November",
+   "15 November",
+   "20 November"
+  ],
+  "k": 1,
+  "uq": "کوپ اکتیس نومبر دو ہزار چھبیس میں کس تاریخ کو شروع ہوا؟",
+  "ans": "9 November",
+  "full": "سوال نمبر اٹھائیس۔ کوپ اکتیس نومبر دو ہزار چھبیس میں کس تاریخ کو شروع ہوا؟"
+ },
+ {
+  "n": 29,
+  "en": "In which city did Xi Jinping and Donald Trump hold their summit in late September 2026?",
+  "opts": [
+   "Beijing",
+   "Washington, D.C.",
+   "Geneva",
+   "Shenzhen"
+  ],
+  "k": 1,
+  "uq": "ستمبر کے آخر میں شی جن پنگ اور ڈونلڈ ٹرمپ کی سربراہی ملاقات کس شہر میں ہوئی؟",
+  "ans": "Washington, D.C.",
+  "full": "سوال نمبر انتیس۔ ستمبر کے آخر میں شی جن پنگ اور ڈونلڈ ٹرمپ کی سربراہی ملاقات کس شہر میں ہوئی؟"
+ },
+ {
+  "n": 30,
+  "en": "Which Chinese city is hosting the APEC summit in November 2026?",
+  "opts": [
+   "Shanghai",
+   "Hangzhou",
+   "Shenzhen",
+   "Guangzhou"
+  ],
+  "k": 2,
+  "uq": "نومبر دو ہزار چھبیس میں ایپیک سربراہی اجلاس کی میزبانی کون سا چینی شہر کر رہا ہے؟",
+  "ans": "Shenzhen",
+  "full": "سوال نمبر تیس۔ نومبر دو ہزار چھبیس میں ایپیک سربراہی اجلاس کی میزبانی کون سا چینی شہر کر رہا ہے؟"
+ },
+ {
+  "n": 31,
+  "en": "Which country holds the presidency of the G20 in 2026 and hosts its summit at Trump National Doral in Miami?",
+  "opts": [
+   "United States",
+   "Brazil",
+   "South Africa",
+   "India"
+  ],
+  "k": 0,
+  "uq": "دو ہزار چھبیس میں جی ٹوئنٹی کی صدارت کس ملک کے پاس ہے، جس کا اجلاس میامی کے ٹرمپ نیشنل ڈورل میں ہو رہا ہے؟",
+  "ans": "United States",
+  "full": "سوال نمبر اکتیس۔ دو ہزار چھبیس میں جی ٹوئنٹی کی صدارت کس ملک کے پاس ہے، جس کا اجلاس میامی کے ٹرمپ نیشنل ڈورل میں ہو رہا ہے؟"
+ },
+ {
+  "n": 32,
+  "en": "Which team won the FIFA World Cup 2026, whose final was played on 19 July 2026?",
+  "opts": [
+   "Argentina",
+   "France",
+   "Spain",
+   "Brazil"
+  ],
+  "k": 2,
+  "uq": "فیفا ورلڈ کپ دو ہزار چھبیس کس ٹیم نے جیتا، جس کا فائنل انیس جولائی کو کھیلا گیا؟",
+  "ans": "Spain",
+  "full": "سوال نمبر بتیس۔ فیفا ورلڈ کپ دو ہزار چھبیس کس ٹیم نے جیتا، جس کا فائنل انیس جولائی کو کھیلا گیا؟"
+ },
+ {
+  "n": 33,
+  "en": "Which team was the runner-up in the FIFA World Cup 2026 final?",
+  "opts": [
+   "England",
+   "Argentina",
+   "Germany",
+   "Portugal"
+  ],
+  "k": 1,
+  "uq": "فیفا ورلڈ کپ دو ہزار چھبیس کے فائنل میں رنر اپ کون سی ٹیم رہی؟",
+  "ans": "Argentina",
+  "full": "سوال نمبر تینتیس۔ فیفا ورلڈ کپ دو ہزار چھبیس کے فائنل میں رنر اپ کون سی ٹیم رہی؟"
+ },
+ {
+  "n": 34,
+  "en": "The FIFA World Cup 2026 was jointly hosted by which three countries?",
+  "opts": [
+   "USA, Canada and Mexico",
+   "USA, Brazil and Mexico",
+   "Canada, Mexico and Cuba",
+   "USA, Canada and Argentina"
+  ],
+  "k": 0,
+  "uq": "فیفا ورلڈ کپ دو ہزار چھبیس کی میزبانی مشترکہ طور پر کن تین ممالک نے کی؟",
+  "ans": "USA, Canada and Mexico",
+  "full": "سوال نمبر چونتیس۔ فیفا ورلڈ کپ دو ہزار چھبیس کی میزبانی مشترکہ طور پر کن تین ممالک نے کی؟"
+ },
+ {
+  "n": 35,
+  "en": "How many FIFA World Cup titles does Spain have after winning in July 2026?",
+  "opts": [
+   "One",
+   "Two",
+   "Three",
+   "Four"
+  ],
+  "k": 1,
+  "uq": "جولائی دو ہزار چھبیس میں جیتنے کے بعد اسپین کے کتنے فیفا ورلڈ کپ ٹائٹل ہو گئے؟",
+  "ans": "Two",
+  "full": "سوال نمبر پینتیس۔ جولائی دو ہزار چھبیس میں جیتنے کے بعد اسپین کے کتنے فیفا ورلڈ کپ ٹائٹل ہو گئے؟"
+ },
+ {
+  "n": 36,
+  "en": "The 2026 Nobel Prize in Economic Sciences, announced on 12 October 2026, was awarded to Michael Woodford and whom?",
+  "opts": [
+   "Paul Krugman",
+   "Robert E. Hall",
+   "Ben Bernanke",
+   "Joseph Stiglitz"
+  ],
+  "k": 1,
+  "uq": "دو ہزار چھبیس کا معاشیات کا نوبیل انعام مائیکل ووڈ فورڈ اور کس کو دیا گیا؟",
+  "ans": "Robert E. Hall",
+  "full": "سوال نمبر چھتیس۔ دو ہزار چھبیس کا معاشیات کا نوبیل انعام مائیکل ووڈ فورڈ اور کس کو دیا گیا؟"
+ },
+ {
+  "n": 37,
+  "en": "Which ECO summit was held in Tehran, as reported on 4 Dec 2026?",
+  "opts": [
+   "16th ECO Summit",
+   "18th ECO Summit",
+   "17th ECO Summit",
+   "20th ECO Summit"
+  ],
+  "k": 1,
+  "uq": "تہران میں ہونے والا ای سی او سربراہی اجلاس کون سا تھا؟",
+  "ans": "18th ECO Summit",
+  "full": "سوال نمبر سینتیس۔ تہران میں ہونے والا ای سی او سربراہی اجلاس کون سا تھا؟"
+ },
+ {
+  "n": 38,
+  "en": "By how much did the gender gap in electoral rolls narrow in 2026, according to the CEC (Dawn, 4 Dec 2026)?",
+  "opts": [
+   "4.6%",
+   "6.4%",
+   "8.4%",
+   "12.4%"
+  ],
+  "k": 1,
+  "uq": "ڈان کے مطابق چیف الیکشن کمشنر نے بتایا کہ انتخابی فہرستوں میں صنفی فرق کتنا کم ہوا؟",
+  "ans": "6.4%",
+  "full": "سوال نمبر اڑتیس۔ ڈان کے مطابق چیف الیکشن کمشنر نے بتایا کہ انتخابی فہرستوں میں صنفی فرق کتنا کم ہوا؟"
+ },
+ {
+  "n": 39,
+  "en": "Yemeni forces hit Houthi positions in which city with 12 air raids, as reported by Dawn on 4 Dec 2026?",
+  "opts": [
+   "Aden",
+   "Sanaa",
+   "Taiz",
+   "Hodeidah"
+  ],
+  "k": 2,
+  "uq": "ڈان کے مطابق یمنی فورسز نے بارہ فضائی حملوں میں حوثیوں کے ٹھکانوں کو کس شہر میں نشانہ بنایا؟",
+  "ans": "Taiz",
+  "full": "سوال نمبر انتالیس۔ ڈان کے مطابق یمنی فورسز نے بارہ فضائی حملوں میں حوثیوں کے ٹھکانوں کو کس شہر میں نشانہ بنایا؟"
+ },
+ {
+  "n": 40,
+  "en": "Who is the Secretary General of the Economic Cooperation Organization (ECO), as quoted by Dawn on 3 Dec 2026?",
+  "opts": [
+   "Tom Fletcher",
+   "Raashid Wali Janjua",
+   "Imtiaz Ali",
+   "Asad Majeed Khan"
+  ],
+  "k": 3,
+  "uq": "اقتصادی تعاون تنظیم ای سی او کے سیکریٹری جنرل کون ہیں؟",
+  "ans": "Asad Majeed Khan",
+  "full": "سوال نمبر چالیس۔ اقتصادی تعاون تنظیم ای سی او کے سیکریٹری جنرل کون ہیں؟"
+ },
+ {
+  "n": 41,
+  "en": "About how much was ECO intra-regional trade over the past year, according to Dawn?",
+  "opts": [
+   "$38 billion",
+   "$98 billion",
+   "$138 billion",
+   "$238 billion"
+  ],
+  "k": 2,
+  "uq": "ای سی او کی گزشتہ سال کی علاقائی تجارت تقریباً کتنی رہی؟",
+  "ans": "$138 billion",
+  "full": "سوال نمبر اکتالیس۔ ای سی او کی گزشتہ سال کی علاقائی تجارت تقریباً کتنی رہی؟"
+ },
+ {
+  "n": 42,
+  "en": "By which year do ECO member states aim to double intra-regional trade?",
+  "opts": [
+   "2030",
+   "2035",
+   "2028",
+   "2040"
+  ],
+  "k": 1,
+  "uq": "ای سی او کے رکن ممالک علاقائی تجارت کو دگنا کرنے کا ہدف کس سال تک رکھتے ہیں؟",
+  "ans": "2035",
+  "full": "سوال نمبر بیالیس۔ ای سی او کے رکن ممالک علاقائی تجارت کو دگنا کرنے کا ہدف کس سال تک رکھتے ہیں؟"
+ },
+ {
+  "n": 43,
+  "en": "Which organisation reported a 12% drop in terrorist attacks in November 2026?",
+  "opts": [
+   "PICSS",
+   "NADRA",
+   "PEMRA",
+   "NACTA"
+  ],
+  "k": 0,
+  "uq": "نومبر دو ہزار چھبیس میں دہشت گرد حملوں میں بارہ فیصد کمی کی رپورٹ کس ادارے نے دی؟",
+  "ans": "PICSS",
+  "full": "سوال نمبر تینتالیس۔ نومبر دو ہزار چھبیس میں دہشت گرد حملوں میں بارہ فیصد کمی کی رپورٹ کس ادارے نے دی؟"
+ },
+ {
+  "n": 44,
+  "en": "Which Belgian prime minister resigned in December 2026 after his coalition failed to agree on a budget?",
+  "opts": [
+   "Bart De Wever",
+   "Alexander De Croo",
+   "Charles Michel",
+   "Dick Schoof"
+  ],
+  "k": 0,
+  "uq": "بجٹ پر اتفاق نہ ہونے پر دسمبر دو ہزار چھبیس میں کس بیلجیئم وزیرِ اعظم نے استعفیٰ دیا؟",
+  "ans": "Bart De Wever",
+  "full": "سوال نمبر چوالیس۔ بجٹ پر اتفاق نہ ہونے پر دسمبر دو ہزار چھبیس میں کس بیلجیئم وزیرِ اعظم نے استعفیٰ دیا؟"
+ },
+ {
+  "n": 45,
+  "en": "What was the name of the cyclone that struck the Maldives on 11 December 2026, described as the first in 150 years?",
+  "opts": [
+   "Bertrand",
+   "Asna",
+   "Remal",
+   "Kaani"
+  ],
+  "k": 3,
+  "uq": "گیارہ دسمبر دو ہزار چھبیس کو مالدیپ سے ٹکرانے والے طوفان کا نام کیا تھا؟",
+  "ans": "Kaani",
+  "full": "سوال نمبر پینتالیس۔ گیارہ دسمبر دو ہزار چھبیس کو مالدیپ سے ٹکرانے والے طوفان کا نام کیا تھا؟"
+ },
+ {
+  "n": 46,
+  "en": "Iraq’s National Museum, reopened in December 2026, displays a clay tablet fragment from which ancient work?",
+  "opts": [
+   "The Code of Hammurabi",
+   "The Epic of Gilgamesh",
+   "The Enuma Elish",
+   "The Cyrus Cylinder"
+  ],
+  "k": 1,
+  "uq": "دسمبر میں دوبارہ کھلنے والے عراق کے قومی عجائب گھر میں کس قدیم تحریر کا مٹی کا ٹکڑا رکھا ہے؟",
+  "ans": "The Epic of Gilgamesh",
+  "full": "سوال نمبر چھیالیس۔ دسمبر میں دوبارہ کھلنے والے عراق کے قومی عجائب گھر میں کس قدیم تحریر کا مٹی کا ٹکڑا رکھا ہے؟"
+ },
+ {
+  "n": 47,
+  "en": "In which city was Kingdom Tower damaged in a Houthi attack, according to Dawn’s world coverage on 9 December 2026?",
+  "opts": [
+   "Riyadh",
+   "Jeddah",
+   "Doha",
+   "Dubai"
+  ],
+  "k": 0,
+  "uq": "ڈان کے مطابق حوثی حملے میں کنگڈم ٹاور کس شہر میں متاثر ہوا؟",
+  "ans": "Riyadh",
+  "full": "سوال نمبر سینتالیس۔ ڈان کے مطابق حوثی حملے میں کنگڈم ٹاور کس شہر میں متاثر ہوا؟"
+ },
+ {
+  "n": 48,
+  "en": "Reko Diq, in the news after the December 2026 attack, is mainly a project to mine which minerals?",
+  "opts": [
+   "Iron ore and zinc",
+   "Copper and gold",
+   "Coal and salt",
+   "Lithium and tin"
+  ],
+  "k": 1,
+  "uq": "ریکوڈک بنیادی طور پر کن معدنیات کا منصوبہ ہے؟",
+  "ans": "Copper and gold",
+  "full": "سوال نمبر اڑتالیس۔ ریکوڈک بنیادی طور پر کن معدنیات کا منصوبہ ہے؟"
+ },
+ {
+  "n": 49,
+  "en": "The ADB left India’s FY2027 growth forecast unchanged at what rate?",
+  "opts": [
+   "7.1%",
+   "6.4%",
+   "5.0%",
+   "8.2%"
+  ],
+  "k": 0,
+  "uq": "اے ڈی بی نے بھارت کی مالی سال دو ہزار ستائیس کی ترقی کا تخمینہ کتنا برقرار رکھا؟",
+  "ans": "7.1%",
+  "full": "سوال نمبر انچاس۔ اے ڈی بی نے بھارت کی مالی سال دو ہزار ستائیس کی ترقی کا تخمینہ کتنا برقرار رکھا؟"
+ },
+ {
+  "n": 50,
+  "en": "Airshow China 2026, where Saudi Arabia set up a pavilion, runs from 7 to 13 December in which Chinese city?",
+  "opts": [
+   "Shenzhen",
+   "Zhuhai",
+   "Beijing",
+   "Shanghai"
+  ],
+  "k": 1,
+  "uq": "ایئر شو چائنا دو ہزار چھبیس سات سے تیرہ دسمبر تک کس چینی شہر میں ہو رہا ہے؟",
+  "ans": "Zhuhai",
+  "full": "سوال نمبر پچاس۔ ایئر شو چائنا دو ہزار چھبیس سات سے تیرہ دسمبر تک کس چینی شہر میں ہو رہا ہے؟"
+ }
+]
