@@ -1,7 +1,8 @@
 {
- "next_day_to_build": 11,
+ "next_day_to_build": 12,
  "queued_days": [
-  10
+  10,
+  11
  ],
  "uploaded": [
   {
@@ -423,9 +424,10 @@
  "day_kinds": {
   "8": "long-ca",
   "9": "short-ca",
-  "10": "long-ca"
+  "10": "long-ca",
+  "11": "short-ca"
  },
- "next_kind_to_build": "short-ca",
+ "next_kind_to_build": "long-ca",
  "plan": "From Day 8 on: CURRENT AFFAIRS only (Pakistan + international), no more vocabulary. ONE upload per day, alternating: long video (50 MCQs, ~14 min) one day, short (4 MCQs, <60 s vertical) the next. Day 8 long, Day 9 short, Day 10 long, ...",
  "used_ca": [
   "by roughly how much is the fbr expected to miss its rs18.1 trillion co",
@@ -531,6 +533,10 @@
   "in which city was kingdom tower damaged in a houthi attack, according ",
   "reko diq, in the news after the december 2026 attack, is mainly a proj",
   "the adb left india’s fy2027 growth forecast unchanged at what rate?",
-  "airshow china 2026, where saudi arabia set up a pavilion, runs from 7 "
+  "airshow china 2026, where saudi arabia set up a pavilion, runs from 7 ",
+  "from which date is the css written examination scheduled to begin, as ",
+  "by what percentage did the rupee gain against the us dollar during 202",
+  "which country is the official host of the cop31 un climate conference ",
+  "by what margin did india beat new zealand in the 2026 t20 world cup fi"
  ]
 }
