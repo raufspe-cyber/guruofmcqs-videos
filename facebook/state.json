@@ -38,6 +38,19 @@
    ],
    "file": "facebook/reels/2026-12-31-morning-ca.mp4",
    "post_id": "107731071989825_1175239968586966"
+  },
+  {
+   "date": "2026-12-31",
+   "slot": "daily-240",
+   "kind": "gk-reel",
+   "questions": [
+    "Which is the longest river in Africa?",
+    "Which vitamin does our skin make in sunlight?",
+    "In which year did World War II end?",
+    "Which instrument records earthquakes?"
+   ],
+   "file": "facebook/reels/2026-12-31-daily-240.mp4",
+   "post_id": "107731071989825_1175544045223225"
   }
  ]
 }
