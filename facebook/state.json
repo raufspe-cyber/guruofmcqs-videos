@@ -12,6 +12,32 @@
    ],
    "file": "facebook/reels/2026-12-30-morning.mp4",
    "post_id": "107731071989825_1174316568679306"
+  },
+  {
+   "date": "2026-12-31",
+   "slot": "morning",
+   "kind": "gk-reel",
+   "questions": [
+    "What is the national flower of Pakistan?",
+    "Which is the smallest country in the world by area?",
+    "Which gas do plants absorb from the air to make food?",
+    "What is the chemical symbol of gold?"
+   ],
+   "file": "facebook/reels/2026-12-31-morning.mp4",
+   "post_id": "107731071989825_1175234641920832"
+  },
+  {
+   "date": "2026-12-31",
+   "slot": "morning-ca",
+   "kind": "ca-reel",
+   "questions": [
+    "Which cabinet cleared signing the Pakistan-GCC trade deal in Dec 2026?",
+    "What policy rate did the State Bank of Pakistan keep on 14 December 2026?",
+    "Which US city hosted the G20 Summit in December 2026?",
+    "About how much did the IMF approve for Pakistan in December 2026?"
+   ],
+   "file": "facebook/reels/2026-12-31-morning-ca.mp4",
+   "post_id": "107731071989825_1175239968586966"
   }
  ]
 }
