@@ -1,7 +1,6 @@
 {
  "next_day_to_build": 12,
  "queued_days": [
-  10,
   11
  ],
  "uploaded": [
@@ -66,6 +65,14 @@
    "kind": "short-ca",
    "thumbnail": "none (short)",
    "subtitles": "Urdu published 2026-12-31 (dialog closed after Publish; toast not captured)"
+  },
+  {
+   "day": 10,
+   "video_id": "zomm3XxjBpg",
+   "date": "2027-01-01",
+   "kind": "long-ca",
+   "thumbnail": "set via Windsor",
+   "subtitles": "PENDING - Chrome not available in scheduled run; upload queue/day10/video.srt in YouTube Studio"
   }
  ],
  "used_items": [
