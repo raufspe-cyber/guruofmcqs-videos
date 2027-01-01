@@ -51,6 +51,19 @@
    ],
    "file": "facebook/reels/2026-12-31-daily-240.mp4",
    "post_id": "107731071989825_1175544045223225"
+  },
+  {
+   "date": "2027-01-01",
+   "slot": "daily-240",
+   "kind": "gk-reel",
+   "questions": [
+    "What is the capital city of Australia?",
+    "Which metal is liquid at room temperature?",
+    "Which blood group is the universal red cell donor?",
+    "Who was the first person to walk on the Moon?"
+   ],
+   "file": "facebook/reels/2027-01-01-daily-240.mp4",
+   "post_id": "107731071989825_1176864795091150"
   }
  ]
 }
