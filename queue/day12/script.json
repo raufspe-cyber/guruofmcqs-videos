@@ -1,0 +1,702 @@
+[
+ {
+  "n": 1,
+  "en": "Pakistan completed which term as an elected non-permanent member of the UN Security Council at the end of 2026, as reported by Dawn?",
+  "opts": [
+   "Sixth term",
+   "Seventh term",
+   "Eighth term",
+   "Ninth term"
+  ],
+  "k": 2,
+  "uq": "ڈان کے مطابق، پاکستان نے 2026 کے آخر میں سلامتی کونسل کے منتخب غیر مستقل رکن کی حیثیت سے کون سی مدت مکمل کی؟",
+  "ans": "Eighth term",
+  "full": "سوال نمبر ایک۔ ڈان کے مطابق، پاکستان نے 2026 کے آخر میں سلامتی کونسل کے منتخب غیر مستقل رکن کی حیثیت سے کون سی مدت مکمل کی؟"
+ },
+ {
+  "n": 2,
+  "en": "How many people were reported injured by aerial firing in Karachi during New Year’s Eve celebrations, according to Dawn?",
+  "opts": [
+   "2",
+   "24",
+   "109",
+   "116"
+  ],
+  "k": 1,
+  "uq": "ڈان کے مطابق، نئے سال کی رات کراچی میں ہوائی فائرنگ سے کتنے افراد زخمی ہوئے؟",
+  "ans": "24",
+  "full": "سوال نمبر دو۔ ڈان کے مطابق، نئے سال کی رات کراچی میں ہوائی فائرنگ سے کتنے افراد زخمی ہوئے؟"
+ },
+ {
+  "n": 3,
+  "en": "According to Express Tribune’s report of 31 December 2026, by about what percentage did Pakistan’s GDP grow in the first quarter of the fiscal year?",
+  "opts": [
+   "2.84%",
+   "3.84%",
+   "4.84%",
+   "5.10%"
+  ],
+  "k": 1,
+  "uq": "ایکسپریس ٹربیون کی 31 دسمبر 2026 کی رپورٹ کے مطابق، مالی سال کی پہلی سہ ماہی میں پاکستان کی جی ڈی پی تقریباً کتنے فیصد بڑھی؟",
+  "ans": "3.84%",
+  "full": "سوال نمبر تین۔ ایکسپریس ٹربیون کی 31 دسمبر 2026 کی رپورٹ کے مطابق، مالی سال کی پہلی سہ ماہی میں پاکستان کی جی ڈی پی تقریباً کتنے فیصد بڑھی؟"
+ },
+ {
+  "n": 4,
+  "en": "The FBR is reported to be eyeing notices to roughly how many retailers over their electricity use?",
+  "opts": [
+   "5,000",
+   "15,000",
+   "50,000",
+   "264,000"
+  ],
+  "k": 2,
+  "uq": "رپورٹ کے مطابق، ایف بی آر بجلی کے استعمال پر تقریباً کتنے خوردہ فروشوں کو نوٹس بھیجنے پر غور کر رہا ہے؟",
+  "ans": "50,000",
+  "full": "سوال نمبر چار۔ رپورٹ کے مطابق، ایف بی آر بجلی کے استعمال پر تقریباً کتنے خوردہ فروشوں کو نوٹس بھیجنے پر غور کر رہا ہے؟"
+ },
+ {
+  "n": 5,
+  "en": "How many brick kilns did the Punjab Environment Protection Agency demolish in 2026, as reported by Dawn?",
+  "opts": [
+   "607",
+   "1,160",
+   "1,480",
+   "1,607"
+  ],
+  "k": 3,
+  "uq": "ڈان کے مطابق، پنجاب انوائرنمنٹ پروٹیکشن ایجنسی نے 2026 میں کتنے اینٹوں کے بھٹے گرائے؟",
+  "ans": "1,607",
+  "full": "سوال نمبر پانچ۔ ڈان کے مطابق، پنجاب انوائرنمنٹ پروٹیکشن ایجنسی نے 2026 میں کتنے اینٹوں کے بھٹے گرائے؟"
+ },
+ {
+  "n": 6,
+  "en": "According to a report on the Public Sector Development Programme (PSDP), how many of its 778 projects were running behind schedule?",
+  "opts": [
+   "478",
+   "596",
+   "678",
+   "778"
+  ],
+  "k": 1,
+  "uq": "پبلک سیکٹر ڈویلپمنٹ پروگرام کی رپورٹ کے مطابق، اس کے 778 منصوبوں میں سے کتنے تاخیر کا شکار تھے؟",
+  "ans": "596",
+  "full": "سوال نمبر چھ۔ پبلک سیکٹر ڈویلپمنٹ پروگرام کی رپورٹ کے مطابق، اس کے 778 منصوبوں میں سے کتنے تاخیر کا شکار تھے؟"
+ },
+ {
+  "n": 7,
+  "en": "At a UN Security Council Arria-formula meeting on securing sea lanes, which instrument did Pakistan describe as the core legal framework?",
+  "opts": [
+   "Vienna Convention on Diplomatic Relations",
+   "Antarctic Treaty",
+   "Montreux Convention",
+   "UN Convention on the Law of the Sea"
+  ],
+  "k": 3,
+  "uq": "سمندری راستوں کے تحفظ پر سلامتی کونسل کے اجلاس میں پاکستان نے کس دستاویز کو بنیادی قانونی ڈھانچہ قرار دیا؟",
+  "ans": "UN Convention on the Law of the Sea",
+  "full": "سوال نمبر سات۔ سمندری راستوں کے تحفظ پر سلامتی کونسل کے اجلاس میں پاکستان نے کس دستاویز کو بنیادی قانونی ڈھانچہ قرار دیا؟"
+ },
+ {
+  "n": 8,
+  "en": "Which minister told the Senate that border crossings with Afghanistan would stay closed until security improves?",
+  "opts": [
+   "Attaullah Tarar",
+   "Tariq Fazal Chaudhry",
+   "Khawaja Asif",
+   "Ahsan Iqbal"
+  ],
+  "k": 1,
+  "uq": "کس وزیر نے سینیٹ کو بتایا کہ سکیورٹی بہتر ہونے تک افغانستان کے ساتھ سرحدی گزرگاہیں بند رہیں گی؟",
+  "ans": "Tariq Fazal Chaudhry",
+  "full": "سوال نمبر آٹھ۔ کس وزیر نے سینیٹ کو بتایا کہ سکیورٹی بہتر ہونے تک افغانستان کے ساتھ سرحدی گزرگاہیں بند رہیں گی؟"
+ },
+ {
+  "n": 9,
+  "en": "Afghan transit trade through Pakistan in FY26 was worth about:",
+  "opts": [
+   "$367 million",
+   "$1.2 billion",
+   "$2 billion",
+   "$5 billion"
+  ],
+  "k": 0,
+  "uq": "مالی سال 2026 میں پاکستان کے ذریعے افغان ٹرانزٹ تجارت کی مالیت تقریباً کتنی تھی؟",
+  "ans": "$367 million",
+  "full": "سوال نمبر نو۔ مالی سال 2026 میں پاکستان کے ذریعے افغان ٹرانزٹ تجارت کی مالیت تقریباً کتنی تھی؟"
+ },
+ {
+  "n": 10,
+  "en": "According to the joint statement on the first Pakistan-UK Bilateral Political Dialogue, where will the next round be held in 2027?",
+  "opts": [
+   "Manchester",
+   "Lahore",
+   "London",
+   "Edinburgh"
+  ],
+  "k": 2,
+  "uq": "پاکستان اور برطانیہ کے پہلے دو طرفہ سیاسی مکالمے کے مشترکہ بیان کے مطابق، 2027 میں اگلا دور کہاں ہوگا؟",
+  "ans": "London",
+  "full": "سوال نمبر دس۔ پاکستان اور برطانیہ کے پہلے دو طرفہ سیاسی مکالمے کے مشترکہ بیان کے مطابق، 2027 میں اگلا دور کہاں ہوگا؟"
+ },
+ {
+  "n": 11,
+  "en": "According to speakers at the Future Summit, what is key to Pakistan’s progress, as reported by Dawn Business on 9 December 2026?",
+  "opts": [
+   "Higher import tariffs",
+   "A fixed exchange rate",
+   "Larger subsidies",
+   "Continuity in policies"
+  ],
+  "k": 3,
+  "uq": "فیوچر سمٹ کے مقررین کے مطابق، پاکستان کی ترقی کی کلید کیا ہے؟",
+  "ans": "Continuity in policies",
+  "full": "سوال نمبر گیارہ۔ فیوچر سمٹ کے مقررین کے مطابق، پاکستان کی ترقی کی کلید کیا ہے؟"
+ },
+ {
+  "n": 12,
+  "en": "How much did Pakistan raise through its inaugural rupee-denominated bond, as reported by Dawn on 9 December 2026?",
+  "opts": [
+   "$1 billion (Rs280 billion)",
+   "$500 million (Rs140 billion)",
+   "$250 million (Rs70 billion)",
+   "$471 million (Rs130 billion)"
+  ],
+  "k": 3,
+  "uq": "پاکستان نے اپنے پہلے روپے والے بانڈ سے کتنی رقم حاصل کی؟",
+  "ans": "$471 million (Rs130 billion)",
+  "full": "سوال نمبر بارہ۔ پاکستان نے اپنے پہلے روپے والے بانڈ سے کتنی رقم حاصل کی؟"
+ },
+ {
+  "n": 13,
+  "en": "Dawn described the launch of Apple Pay in Pakistan in December 2026 as a step towards what?",
+  "opts": [
+   "A cashless economy",
+   "Fuel subsidy reform",
+   "Higher import duties",
+   "A new Islamic banking law"
+  ],
+  "k": 0,
+  "uq": "ڈان کے مطابق، دسمبر 2026 میں پاکستان میں ایپل پے کا آغاز کس سمت ایک قدم قرار دیا گیا؟",
+  "ans": "A cashless economy",
+  "full": "سوال نمبر تیرہ۔ ڈان کے مطابق، دسمبر 2026 میں پاکستان میں ایپل پے کا آغاز کس سمت ایک قدم قرار دیا گیا؟"
+ },
+ {
+  "n": 14,
+  "en": "What did the State Bank of Pakistan’s Monetary Policy Committee decide on 26 October 2026?",
+  "opts": [
+   "Keep the policy rate unchanged at 11.5%",
+   "Cut the policy rate by 50 bps to 11%",
+   "Raise the policy rate by 100 bps to 12.5%",
+   "Raise the policy rate by 50 bps to 12%"
+  ],
+  "k": 3,
+  "uq": "26 اکتوبر 2026 کو اسٹیٹ بینک کی مانیٹری پالیسی کمیٹی نے کیا فیصلہ کیا؟",
+  "ans": "Raise the policy rate by 50 bps to 12%",
+  "full": "سوال نمبر چودہ۔ 26 اکتوبر 2026 کو اسٹیٹ بینک کی مانیٹری پالیسی کمیٹی نے کیا فیصلہ کیا؟"
+ },
+ {
+  "n": 15,
+  "en": "In July 2026 the State Bank of Pakistan kept its policy rate unchanged at what level?",
+  "opts": [
+   "11.5 per cent",
+   "11 per cent",
+   "12 per cent",
+   "10.5 per cent"
+  ],
+  "k": 0,
+  "uq": "جولائی 2026 میں اسٹیٹ بینک آف پاکستان نے پالیسی ریٹ کتنی سطح پر برقرار رکھا؟",
+  "ans": "11.5 per cent",
+  "full": "سوال نمبر پندرہ۔ جولائی 2026 میں اسٹیٹ بینک آف پاکستان نے پالیسی ریٹ کتنی سطح پر برقرار رکھا؟"
+ },
+ {
+  "n": 16,
+  "en": "Which two themes dominated Pakistan’s Google searches for 2026, according to Dawn?",
+  "opts": [
+   "Education and jobs",
+   "Sports and AI",
+   "Food and travel",
+   "Politics and weather"
+  ],
+  "k": 1,
+  "uq": "ڈان کے مطابق، 2026 میں پاکستان کی گوگل سرچز میں کون سے دو موضوعات چھائے رہے؟",
+  "ans": "Sports and AI",
+  "full": "سوال نمبر سولہ۔ ڈان کے مطابق، 2026 میں پاکستان کی گوگل سرچز میں کون سے دو موضوعات چھائے رہے؟"
+ },
+ {
+  "n": 17,
+  "en": "Dawn reported on 9 December 2026 that PM Shehbaz Sharif ordered an “action-oriented” strategy to achieve what?",
+  "opts": [
+   "Cut petrol prices",
+   "Raise tax rates",
+   "Increase investment",
+   "Reduce circular debt"
+  ],
+  "k": 2,
+  "uq": "ڈان نے 9 دسمبر 2026 کو رپورٹ کیا کہ وزیر اعظم شہباز شریف نے کس مقصد کے لیے عملی حکمت عملی کا حکم دیا؟",
+  "ans": "Increase investment",
+  "full": "سوال نمبر سترہ۔ ڈان نے 9 دسمبر 2026 کو رپورٹ کیا کہ وزیر اعظم شہباز شریف نے کس مقصد کے لیے عملی حکمت عملی کا حکم دیا؟"
+ },
+ {
+  "n": 18,
+  "en": "Pakistan and which country reaffirmed their ambition to grow bilateral trade and address business barriers, according to Dawn on 9 December 2026?",
+  "opts": [
+   "Turkey",
+   "United Kingdom",
+   "Japan",
+   "Brazil"
+  ],
+  "k": 1,
+  "uq": "ڈان کے مطابق، پاکستان اور کس ملک نے دو طرفہ تجارت بڑھانے اور کاروباری رکاوٹیں دور کرنے کا عزم دہرایا؟",
+  "ans": "United Kingdom",
+  "full": "سوال نمبر اٹھارہ۔ ڈان کے مطابق، پاکستان اور کس ملک نے دو طرفہ تجارت بڑھانے اور کاروباری رکاوٹیں دور کرنے کا عزم دہرایا؟"
+ },
+ {
+  "n": 19,
+  "en": "The UK and Pakistan agreed to set up which new body to boost trade, as announced in a joint statement on 9 December 2026?",
+  "opts": [
+   "UK-Pakistan Business Court",
+   "South Asia Trade Forum",
+   "Pakistan-UK Trade Council",
+   "Joint Economic and Trade Committee (JETCO)"
+  ],
+  "k": 3,
+  "uq": "مشترکہ بیان کے مطابق، برطانیہ اور پاکستان نے تجارت بڑھانے کے لیے کون سا نیا ادارہ بنانے پر اتفاق کیا؟",
+  "ans": "Joint Economic and Trade Committee (JETCO)",
+  "full": "سوال نمبر انیس۔ مشترکہ بیان کے مطابق، برطانیہ اور پاکستان نے تجارت بڑھانے کے لیے کون سا نیا ادارہ بنانے پر اتفاق کیا؟"
+ },
+ {
+  "n": 20,
+  "en": "At what price per litre did the government keep petrol unchanged for 29 December 2026?",
+  "opts": [
+   "Rs295",
+   "Rs305",
+   "Rs314",
+   "Rs325"
+  ],
+  "k": 1,
+  "uq": "حکومت نے 29 دسمبر 2026 کے لیے پیٹرول کی فی لیٹر قیمت کتنی برقرار رکھی؟",
+  "ans": "Rs305",
+  "full": "سوال نمبر بیس۔ حکومت نے 29 دسمبر 2026 کے لیے پیٹرول کی فی لیٹر قیمت کتنی برقرار رکھی؟"
+ },
+ {
+  "n": 21,
+  "en": "The Economic Coordination Committee (ECC) approved about how much to deal with power-sector circular debt on 28-29 December 2026?",
+  "opts": [
+   "Rs29 billion",
+   "Rs129 billion",
+   "Rs229 billion",
+   "Rs1.29 trillion"
+  ],
+  "k": 1,
+  "uq": "اقتصادی رابطہ کمیٹی نے 28 اور 29 دسمبر 2026 کو بجلی کے شعبے کے گردشی قرضے کے لیے تقریباً کتنی رقم منظور کی؟",
+  "ans": "Rs129 billion",
+  "full": "سوال نمبر اکیس۔ اقتصادی رابطہ کمیٹی نے 28 اور 29 دسمبر 2026 کو بجلی کے شعبے کے گردشی قرضے کے لیے تقریباً کتنی رقم منظور کی؟"
+ },
+ {
+  "n": 22,
+  "en": "By which date are NADRA’s face and iris biometric facilities due to be available, according to the latest reports?",
+  "opts": [
+   "31 December 2026",
+   "15 January 2027",
+   "31 January 2027",
+   "28 February 2027"
+  ],
+  "k": 2,
+  "uq": "تازہ رپورٹس کے مطابق، نادرا کی چہرے اور آنکھ کی پتلی کی بایومیٹرک سہولت کس تاریخ تک دستیاب ہوگی؟",
+  "ans": "31 January 2027",
+  "full": "سوال نمبر بائیس۔ تازہ رپورٹس کے مطابق، نادرا کی چہرے اور آنکھ کی پتلی کی بایومیٹرک سہولت کس تاریخ تک دستیاب ہوگی؟"
+ },
+ {
+  "n": 23,
+  "en": "The CDWP meeting chaired by Planning Minister Ahsan Iqbal on 12 December 2026 cleared development projects worth about:",
+  "opts": [
+   "Rs45.7 billion",
+   "Rs117.5 billion",
+   "Rs268.1 billion",
+   "Rs322.4 billion"
+  ],
+  "k": 2,
+  "uq": "وزیر منصوبہ بندی احسن اقبال کی زیر صدارت 12 دسمبر 2026 کے سی ڈی ڈبلیو پی اجلاس نے تقریباً کتنی مالیت کے منصوبے منظور کیے؟",
+  "ans": "Rs268.1 billion",
+  "full": "سوال نمبر تئیس۔ وزیر منصوبہ بندی احسن اقبال کی زیر صدارت 12 دسمبر 2026 کے سی ڈی ڈبلیو پی اجلاس نے تقریباً کتنی مالیت کے منصوبے منظور کیے؟"
+ },
+ {
+  "n": 24,
+  "en": "Which item recorded the largest week-on-week price fall in the SPI for the week ending 10 December 2026?",
+  "opts": [
+   "Onions",
+   "Chicken",
+   "Sugar",
+   "Tomatoes"
+  ],
+  "k": 3,
+  "uq": "10 دسمبر 2026 کو ختم ہونے والے ہفتے میں، ایس پی آئی میں سب سے زیادہ ہفتہ وار کمی کس چیز کی قیمت میں ہوئی؟",
+  "ans": "Tomatoes",
+  "full": "سوال نمبر چوبیس۔ 10 دسمبر 2026 کو ختم ہونے والے ہفتے میں، ایس پی آئی میں سب سے زیادہ ہفتہ وار کمی کس چیز کی قیمت میں ہوئی؟"
+ },
+ {
+  "n": 25,
+  "en": "JUI-F leaders were freed after a decision by which body, according to Dawn’s front page on 9 December 2026?",
+  "opts": [
+   "The Supreme Court",
+   "The Federal Shariat Court",
+   "A Senate panel",
+   "The Election Commission"
+  ],
+  "k": 2,
+  "uq": "ڈان کے صفحۂ اول کے مطابق، جے یو آئی ایف کے رہنماؤں کو کس ادارے کے فیصلے کے بعد رہا کیا گیا؟",
+  "ans": "A Senate panel",
+  "full": "سوال نمبر پچیس۔ ڈان کے صفحۂ اول کے مطابق، جے یو آئی ایف کے رہنماؤں کو کس ادارے کے فیصلے کے بعد رہا کیا گیا؟"
+ },
+ {
+  "n": 26,
+  "en": "Parliament extended governor’s rule in which province, as reported by Dawn on 9 December 2026?",
+  "opts": [
+   "Sindh",
+   "Khyber Pakhtunkhwa",
+   "Punjab",
+   "Balochistan"
+  ],
+  "k": 1,
+  "uq": "ڈان کے مطابق، پارلیمنٹ نے کس صوبے میں گورنر راج میں توسیع کی؟",
+  "ans": "Khyber Pakhtunkhwa",
+  "full": "سوال نمبر چھبیس۔ ڈان کے مطابق، پارلیمنٹ نے کس صوبے میں گورنر راج میں توسیع کی؟"
+ },
+ {
+  "n": 27,
+  "en": "What was the final deadline set for payments under the government Hajj scheme?",
+  "opts": [
+   "1 December 2026",
+   "31 December 2026",
+   "15 December 2026",
+   "10 December 2026"
+  ],
+  "k": 3,
+  "uq": "سرکاری حج اسکیم کے تحت ادائیگیوں کی آخری تاریخ کیا مقرر کی گئی؟",
+  "ans": "10 December 2026",
+  "full": "سوال نمبر ستائیس۔ سرکاری حج اسکیم کے تحت ادائیگیوں کی آخری تاریخ کیا مقرر کی گئی؟"
+ },
+ {
+  "n": 28,
+  "en": "What was the total UK-Pakistan trade in goods and services in the 12 months to June 2026?",
+  "opts": [
+   "16 billion pounds",
+   "6 billion pounds",
+   "2 billion pounds",
+   "60 billion pounds"
+  ],
+  "k": 1,
+  "uq": "جون 2026 تک کے بارہ مہینوں میں برطانیہ اور پاکستان کے درمیان اشیا اور خدمات کی کل تجارت کتنی تھی؟",
+  "ans": "6 billion pounds",
+  "full": "سوال نمبر اٹھائیس۔ جون 2026 تک کے بارہ مہینوں میں برطانیہ اور پاکستان کے درمیان اشیا اور خدمات کی کل تجارت کتنی تھی؟"
+ },
+ {
+  "n": 29,
+  "en": "Which city hosted the Asian MMA Championships where twin sisters Maliha and Manesha Ali won gold in December 2026?",
+  "opts": [
+   "Tashkent",
+   "Bishkek",
+   "Astana",
+   "Dushanbe"
+  ],
+  "k": 3,
+  "uq": "دسمبر 2026 کی ایشین ایم ایم اے چیمپئن شپ، جہاں جڑواں بہنوں ملیحہ اور منیشہ علی نے سونا جیتا، کس شہر میں ہوئی؟",
+  "ans": "Dushanbe",
+  "full": "سوال نمبر انتیس۔ دسمبر 2026 کی ایشین ایم ایم اے چیمپئن شپ، جہاں جڑواں بہنوں ملیحہ اور منیشہ علی نے سونا جیتا، کس شہر میں ہوئی؟"
+ },
+ {
+  "n": 30,
+  "en": "Until at least which year does the US law signed by President Trump, reported by Dawn on 31 December 2026, ban Chinese cars from the US market?",
+  "opts": [
+   "2030",
+   "2035",
+   "2042",
+   "2050"
+  ],
+  "k": 2,
+  "uq": "ڈان کی 31 دسمبر 2026 کی رپورٹ کے مطابق، صدر ٹرمپ کے دستخط شدہ امریکی قانون کے تحت چینی گاڑیوں پر کم از کم کس سال تک پابندی رہے گی؟",
+  "ans": "2042",
+  "full": "سوال نمبر تیس۔ ڈان کی 31 دسمبر 2026 کی رپورٹ کے مطابق، صدر ٹرمپ کے دستخط شدہ امریکی قانون کے تحت چینی گاڑیوں پر کم از کم کس سال تک پابندی رہے گی؟"
+ },
+ {
+  "n": 31,
+  "en": "How many people were killed when a tour bus plunged off a cliff in eastern Turkiye, as reported by Express Tribune?",
+  "opts": [
+   "12",
+   "18",
+   "23",
+   "25"
+  ],
+  "k": 2,
+  "uq": "ایکسپریس ٹربیون کے مطابق، مشرقی ترکیہ میں ٹور بس کھائی میں گرنے سے کتنے افراد ہلاک ہوئے؟",
+  "ans": "23",
+  "full": "سوال نمبر اکتیس۔ ایکسپریس ٹربیون کے مطابق، مشرقی ترکیہ میں ٹور بس کھائی میں گرنے سے کتنے افراد ہلاک ہوئے؟"
+ },
+ {
+  "n": 32,
+  "en": "Which Hungarian prime minister described the shooting of a nine-year-old Roma girl as incomprehensible, according to Dawn?",
+  "opts": [
+   "Viktor Orban",
+   "Peter Magyar",
+   "Ferenc Gyurcsany",
+   "Gordon Bajnai"
+  ],
+  "k": 1,
+  "uq": "ڈان کے مطابق، کس ہنگری کے وزیر اعظم نے نو سالہ روما بچی کی فائرنگ کو ناقابل فہم قرار دیا؟",
+  "ans": "Peter Magyar",
+  "full": "سوال نمبر بتیس۔ ڈان کے مطابق، کس ہنگری کے وزیر اعظم نے نو سالہ روما بچی کی فائرنگ کو ناقابل فہم قرار دیا؟"
+ },
+ {
+  "n": 33,
+  "en": "Which former New Zealand captain is set to receive a knighthood, as reported by Express Tribune (Reuters) on 31 December 2026?",
+  "opts": [
+   "Tim Southee",
+   "Kane Williamson",
+   "Ross Taylor",
+   "Trent Boult"
+  ],
+  "k": 1,
+  "uq": "ایکسپریس ٹربیون کے مطابق، نیوزی لینڈ کے کس سابق کپتان کو نائٹ ہُڈ دیا جا رہا ہے؟",
+  "ans": "Kane Williamson",
+  "full": "سوال نمبر تینتیس۔ ایکسپریس ٹربیون کے مطابق، نیوزی لینڈ کے کس سابق کپتان کو نائٹ ہُڈ دیا جا رہا ہے؟"
+ },
+ {
+  "n": 34,
+  "en": "Reuters, carried by Express Tribune on 31 December 2026, reported Israel would advance settlement plans for how many homes in the West Bank?",
+  "opts": [
+   "127",
+   "247",
+   "427",
+   "742"
+  ],
+  "k": 2,
+  "uq": "رائٹرز کے مطابق، اسرائیل مغربی کنارے میں کتنے مکانات کے آبادکاری منصوبوں کو آگے بڑھائے گا؟",
+  "ans": "427",
+  "full": "سوال نمبر چونتیس۔ رائٹرز کے مطابق، اسرائیل مغربی کنارے میں کتنے مکانات کے آبادکاری منصوبوں کو آگے بڑھائے گا؟"
+ },
+ {
+  "n": 35,
+  "en": "President Trump said Russia and Ukraine would exchange how many prisoners on 30 and 31 December 2026?",
+  "opts": [
+   "400",
+   "1,000",
+   "1,400",
+   "4,000"
+  ],
+  "k": 2,
+  "uq": "صدر ٹرمپ کے مطابق، 30 اور 31 دسمبر 2026 کو روس اور یوکرین کتنے قیدیوں کا تبادلہ کریں گے؟",
+  "ans": "1,400",
+  "full": "سوال نمبر پینتیس۔ صدر ٹرمپ کے مطابق، 30 اور 31 دسمبر 2026 کو روس اور یوکرین کتنے قیدیوں کا تبادلہ کریں گے؟"
+ },
+ {
+  "n": 36,
+  "en": "How did Vladimir Putin explain a Russian missile entering Finland, according to Dawn?",
+  "opts": [
+   "A deliberate warning",
+   "A technical malfunction",
+   "A navigation test",
+   "A pilot defection"
+  ],
+  "k": 1,
+  "uq": "ڈان کے مطابق، ولادیمیر پوتن نے فن لینڈ میں روسی میزائل کے داخل ہونے کی کیا وضاحت کی؟",
+  "ans": "A technical malfunction",
+  "full": "سوال نمبر چھتیس۔ ڈان کے مطابق، ولادیمیر پوتن نے فن لینڈ میں روسی میزائل کے داخل ہونے کی کیا وضاحت کی؟"
+ },
+ {
+  "n": 37,
+  "en": "Mongolia enthroned a boy as which spiritual leader, a move that could provoke China, as reported by Dawn?",
+  "opts": [
+   "10th Bogd",
+   "14th Dalai Lama",
+   "11th Panchen Lama",
+   "5th Karmapa"
+  ],
+  "k": 0,
+  "uq": "ڈان کے مطابق، منگولیا نے ایک لڑکے کو کس روحانی رہنما کے طور پر تخت نشین کیا، جس سے چین ناراض ہو سکتا ہے؟",
+  "ans": "10th Bogd",
+  "full": "سوال نمبر سینتیس۔ ڈان کے مطابق، منگولیا نے ایک لڑکے کو کس روحانی رہنما کے طور پر تخت نشین کیا، جس سے چین ناراض ہو سکتا ہے؟"
+ },
+ {
+  "n": 38,
+  "en": "Which country announced that it was cutting diplomatic relations with the United States after US strikes on Havana?",
+  "opts": [
+   "Venezuela",
+   "Cuba",
+   "Nicaragua",
+   "Mexico"
+  ],
+  "k": 1,
+  "uq": "کس ملک نے ہوانا پر امریکی حملوں کے بعد امریکا سے سفارتی تعلقات ختم کرنے کا اعلان کیا؟",
+  "ans": "Cuba",
+  "full": "سوال نمبر اڑتیس۔ کس ملک نے ہوانا پر امریکی حملوں کے بعد امریکا سے سفارتی تعلقات ختم کرنے کا اعلان کیا؟"
+ },
+ {
+  "n": 39,
+  "en": "What did President Trump do with the China AI chip bill (Export Controls Modernization Act) in December 2026?",
+  "opts": [
+   "Vetoed it",
+   "Signed it with a ceremony",
+   "Let it become law without signing",
+   "Sent it back for amendments"
+  ],
+  "k": 2,
+  "uq": "دسمبر 2026 میں صدر ٹرمپ نے چین کے خلاف اے آئی چپ بل کے ساتھ کیا کیا؟",
+  "ans": "Let it become law without signing",
+  "full": "سوال نمبر انتالیس۔ دسمبر 2026 میں صدر ٹرمپ نے چین کے خلاف اے آئی چپ بل کے ساتھ کیا کیا؟"
+ },
+ {
+  "n": 40,
+  "en": "Singapore prosecutors charged the firm Megaspeed in a case linked to chips of which company?",
+  "opts": [
+   "Intel",
+   "AMD",
+   "Nvidia",
+   "Qualcomm"
+  ],
+  "k": 2,
+  "uq": "سنگاپور کے استغاثہ نے میگا اسپیڈ کمپنی پر کس کمپنی کی چپس سے متعلق مقدمہ بنایا؟",
+  "ans": "Nvidia",
+  "full": "سوال نمبر چالیس۔ سنگاپور کے استغاثہ نے میگا اسپیڈ کمپنی پر کس کمپنی کی چپس سے متعلق مقدمہ بنایا؟"
+ },
+ {
+  "n": 41,
+  "en": "The Palestinian death toll in Gaza was reported to have reached about how many by 29 December 2026?",
+  "opts": [
+   "55,000",
+   "65,000",
+   "75,000",
+   "85,000"
+  ],
+  "k": 2,
+  "uq": "29 دسمبر 2026 تک غزہ میں فلسطینیوں کی ہلاکتیں تقریباً کتنی بتائی گئیں؟",
+  "ans": "75,000",
+  "full": "سوال نمبر اکتالیس۔ 29 دسمبر 2026 تک غزہ میں فلسطینیوں کی ہلاکتیں تقریباً کتنی بتائی گئیں؟"
+ },
+ {
+  "n": 42,
+  "en": "Brent crude futures edged lower to about what price per barrel on 29 December 2026 on hopes of US-Iran talks?",
+  "opts": [
+   "$70.67",
+   "$80.67",
+   "$90.67",
+   "$100.67"
+  ],
+  "k": 2,
+  "uq": "امریکا ایران مذاکرات کی امید پر 29 دسمبر 2026 کو برینٹ خام تیل تقریباً کس فی بیرل قیمت پر آ گیا؟",
+  "ans": "$90.67",
+  "full": "سوال نمبر بیالیس۔ امریکا ایران مذاکرات کی امید پر 29 دسمبر 2026 کو برینٹ خام تیل تقریباً کس فی بیرل قیمت پر آ گیا؟"
+ },
+ {
+  "n": 43,
+  "en": "By what vote did the US House of Representatives pass a resolution aimed at stopping the Iran war without congressional authorisation?",
+  "opts": [
+   "220-215",
+   "230-200",
+   "218-210",
+   "213-208"
+  ],
+  "k": 3,
+  "uq": "ایران جنگ کو کانگریس کی اجازت کے بغیر روکنے کی قرارداد امریکی ایوان نمائندگان نے کتنے ووٹوں سے منظور کی؟",
+  "ans": "213-208",
+  "full": "سوال نمبر تینتالیس۔ ایران جنگ کو کانگریس کی اجازت کے بغیر روکنے کی قرارداد امریکی ایوان نمائندگان نے کتنے ووٹوں سے منظور کی؟"
+ },
+ {
+  "n": 44,
+  "en": "What was the code name of Canada’s covert project to set up its first dedicated foreign intelligence service?",
+  "opts": [
+   "Polaris",
+   "Arcturus",
+   "Orion",
+   "Sirius"
+  ],
+  "k": 1,
+  "uq": "کینیڈا کی پہلی علیحدہ غیر ملکی انٹیلی جنس سروس بنانے کے خفیہ منصوبے کا کوڈ نام کیا تھا؟",
+  "ans": "Arcturus",
+  "full": "سوال نمبر چوالیس۔ کینیڈا کی پہلی علیحدہ غیر ملکی انٹیلی جنس سروس بنانے کے خفیہ منصوبے کا کوڈ نام کیا تھا؟"
+ },
+ {
+  "n": 45,
+  "en": "Samsung Electronics agreed in December 2026 to buy which US cooling-systems company for about 14.5 billion dollars, its biggest-ever acquisition?",
+  "opts": [
+   "Modexus Solutions",
+   "Harman International",
+   "Carrier Global",
+   "Trane Technologies"
+  ],
+  "k": 0,
+  "uq": "سام سنگ الیکٹرانکس نے دسمبر 2026 میں تقریباً ساڑھے چودہ ارب ڈالر میں کون سی امریکی کولنگ سسٹم کمپنی خریدنے پر اتفاق کیا؟",
+  "ans": "Modexus Solutions",
+  "full": "سوال نمبر پینتالیس۔ سام سنگ الیکٹرانکس نے دسمبر 2026 میں تقریباً ساڑھے چودہ ارب ڈالر میں کون سی امریکی کولنگ سسٹم کمپنی خریدنے پر اتفاق کیا؟"
+ },
+ {
+  "n": 46,
+  "en": "Which company lost an EU court fight over using Facebook and Instagram user data for advertising, as reported on 9 December 2026?",
+  "opts": [
+   "Meta",
+   "Google",
+   "TikTok",
+   "X"
+  ],
+  "k": 0,
+  "uq": "فیس بک اور انسٹاگرام کے صارفین کا ڈیٹا اشتہارات کے لیے استعمال کرنے پر یورپی عدالت میں کون سی کمپنی مقدمہ ہار گئی؟",
+  "ans": "Meta",
+  "full": "سوال نمبر چھیالیس۔ فیس بک اور انسٹاگرام کے صارفین کا ڈیٹا اشتہارات کے لیے استعمال کرنے پر یورپی عدالت میں کون سی کمپنی مقدمہ ہار گئی؟"
+ },
+ {
+  "n": 47,
+  "en": "Airline net profits will shrink by more than a third next year to about how much, according to IATA as reported by Dawn?",
+  "opts": [
+   "$9.3 billion",
+   "$13.9 billion",
+   "$20.4 billion",
+   "$25 billion"
+  ],
+  "k": 1,
+  "uq": "آئی اے ٹی اے کے مطابق، آئندہ سال فضائی کمپنیوں کا خالص منافع ایک تہائی سے زیادہ گھٹ کر تقریباً کتنا رہ جائے گا؟",
+  "ans": "$13.9 billion",
+  "full": "سوال نمبر سینتالیس۔ آئی اے ٹی اے کے مطابق، آئندہ سال فضائی کمپنیوں کا خالص منافع ایک تہائی سے زیادہ گھٹ کر تقریباً کتنا رہ جائے گا؟"
+ },
+ {
+  "n": 48,
+  "en": "In which German state did a far-right party take power for the first time since World War II, according to Dawn’s world coverage on 9 December 2026?",
+  "opts": [
+   "Bavaria",
+   "Saxony",
+   "Saxony-Anhalt",
+   "Hesse"
+  ],
+  "k": 2,
+  "uq": "ڈان کے مطابق، جرمنی کی کس ریاست میں انتہائی دائیں بازو کی جماعت دوسری جنگ عظیم کے بعد پہلی بار اقتدار میں آئی؟",
+  "ans": "Saxony-Anhalt",
+  "full": "سوال نمبر اڑتالیس۔ ڈان کے مطابق، جرمنی کی کس ریاست میں انتہائی دائیں بازو کی جماعت دوسری جنگ عظیم کے بعد پہلی بار اقتدار میں آئی؟"
+ },
+ {
+  "n": 49,
+  "en": "Authorities in southern India raced to contain the spread of which virus, as reported by Dawn on 9 December 2026?",
+  "opts": [
+   "Zika virus",
+   "Nipah virus",
+   "Marburg virus",
+   "Ebola virus"
+  ],
+  "k": 1,
+  "uq": "ڈان کے مطابق، جنوبی بھارت میں حکام نے کس وائرس کو پھیلنے سے روکنے کی کوشش کی؟",
+  "ans": "Nipah virus",
+  "full": "سوال نمبر انچاس۔ ڈان کے مطابق، جنوبی بھارت میں حکام نے کس وائرس کو پھیلنے سے روکنے کی کوشش کی؟"
+ },
+ {
+  "n": 50,
+  "en": "By what margin did Israel’s parliament approve the new coalition government of Gadi Eisenkot?",
+  "opts": [
+   "58-50",
+   "61-59",
+   "64-56",
+   "55-52"
+  ],
+  "k": 0,
+  "uq": "اسرائیلی پارلیمنٹ نے گیڈی آئزن کوٹ کی نئی مخلوط حکومت کو کتنے ووٹوں کے فرق سے منظور کیا؟",
+  "ans": "58-50",
+  "full": "سوال نمبر پچاس۔ اسرائیلی پارلیمنٹ نے گیڈی آئزن کوٹ کی نئی مخلوط حکومت کو کتنے ووٹوں کے فرق سے منظور کیا؟"
+ }
+]

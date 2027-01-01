@@ -1,7 +1,8 @@
 {
- "next_day_to_build": 12,
+ "next_day_to_build": 13,
  "queued_days": [
-  11
+  11,
+  12
  ],
  "uploaded": [
   {
@@ -432,9 +433,10 @@
   "8": "long-ca",
   "9": "short-ca",
   "10": "long-ca",
-  "11": "short-ca"
+  "11": "short-ca",
+  "12": "long-ca"
  },
- "next_kind_to_build": "long-ca",
+ "next_kind_to_build": "short-ca",
  "plan": "From Day 8 on: CURRENT AFFAIRS only (Pakistan + international), no more vocabulary. ONE upload per day, alternating: long video (50 MCQs, ~14 min) one day, short (4 MCQs, <60 s vertical) the next. Day 8 long, Day 9 short, Day 10 long, ...",
  "used_ca": [
   "by roughly how much is the fbr expected to miss its rs18.1 trillion co",
@@ -544,6 +546,56 @@
   "from which date is the css written examination scheduled to begin, as ",
   "by what percentage did the rupee gain against the us dollar during 202",
   "which country is the official host of the cop31 un climate conference ",
-  "by what margin did india beat new zealand in the 2026 t20 world cup fi"
+  "by what margin did india beat new zealand in the 2026 t20 world cup fi",
+  "pakistan completed which term as an elected non-permanent member of th",
+  "how many people were reported injured by aerial firing in karachi duri",
+  "according to express tribune’s report of 31 december 2026, by about wh",
+  "the fbr is reported to be eyeing notices to roughly how many retailers",
+  "how many brick kilns did the punjab environment protection agency demo",
+  "according to a report on the public sector development programme (psdp",
+  "at a un security council arria-formula meeting on securing sea lanes, ",
+  "which minister told the senate that border crossings with afghanistan ",
+  "afghan transit trade through pakistan in fy26 was worth about:",
+  "according to the joint statement on the first pakistan-uk bilateral po",
+  "according to speakers at the future summit, what is key to pakistan’s ",
+  "how much did pakistan raise through its inaugural rupee-denominated bo",
+  "dawn described the launch of apple pay in pakistan in december 2026 as",
+  "what did the state bank of pakistan’s monetary policy committee decide",
+  "in july 2026 the state bank of pakistan kept its policy rate unchanged",
+  "which two themes dominated pakistan’s google searches for 2026, accord",
+  "dawn reported on 9 december 2026 that pm shehbaz sharif ordered an “ac",
+  "pakistan and which country reaffirmed their ambition to grow bilateral",
+  "the uk and pakistan agreed to set up which new body to boost trade, as",
+  "at what price per litre did the government keep petrol unchanged for 2",
+  "the economic coordination committee (ecc) approved about how much to d",
+  "by which date are nadra’s face and iris biometric facilities due to be",
+  "the cdwp meeting chaired by planning minister ahsan iqbal on 12 decemb",
+  "which item recorded the largest week-on-week price fall in the spi for",
+  "jui-f leaders were freed after a decision by which body, according to ",
+  "parliament extended governor’s rule in which province, as reported by ",
+  "what was the final deadline set for payments under the government hajj",
+  "what was the total uk-pakistan trade in goods and services in the 12 m",
+  "which city hosted the asian mma championships where twin sisters malih",
+  "until at least which year does the us law signed by president trump, r",
+  "how many people were killed when a tour bus plunged off a cliff in eas",
+  "which hungarian prime minister described the shooting of a nine-year-o",
+  "which former new zealand captain is set to receive a knighthood, as re",
+  "reuters, carried by express tribune on 31 december 2026, reported isra",
+  "president trump said russia and ukraine would exchange how many prison",
+  "how did vladimir putin explain a russian missile entering finland, acc",
+  "mongolia enthroned a boy as which spiritual leader, a move that could ",
+  "which country announced that it was cutting diplomatic relations with ",
+  "what did president trump do with the china ai chip bill (export contro",
+  "singapore prosecutors charged the firm megaspeed in a case linked to c",
+  "the palestinian death toll in gaza was reported to have reached about ",
+  "brent crude futures edged lower to about what price per barrel on 29 d",
+  "by what vote did the us house of representatives pass a resolution aim",
+  "what was the code name of canada’s covert project to set up its first ",
+  "samsung electronics agreed in december 2026 to buy which us cooling-sy",
+  "which company lost an eu court fight over using facebook and instagram",
+  "airline net profits will shrink by more than a third next year to abou",
+  "in which german state did a far-right party take power for the first t",
+  "authorities in southern india raced to contain the spread of which vir",
+  "by what margin did israel’s parliament approve the new coalition gover"
  ]
 }
