@@ -4,7 +4,8 @@ import os,sys,json
 QB,AB,TITLE,CH=sys.argv[1:5]
 exec(open('vsplit.py').read().split("if __name__")[0])
 os.makedirs('aud',exist_ok=True); os.makedirs('ans',exist_ok=True)
-split(QB,1,4,'aud','q'); split(AB,1,4,'ans','a')
+N=len(json.load(open('script.json')))
+split(QB,1,N,'aud','q'); split(AB,1,N,'ans','a')
 C=json.load(open(CH))
 src=open('vshort.py').read().replace('THINK=2','THINK=3').replace('fps=15,','fps=30,')
 src=src.replace("'Current Affairs Quiz'",repr(TITLE))
