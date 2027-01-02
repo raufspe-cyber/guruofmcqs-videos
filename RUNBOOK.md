@@ -1,6 +1,8 @@
 # GURU OF MCQS daily video: runbook (CURRENT AFFAIRS, changed 2026-12-28 by Rauf)
 
-Goal: every day at 20:20 (8:20 PM Asia/Karachi) publish ONE public video to the YouTube channel GURU OF MCQS.
+Goal: publish ONE public video per scheduled slot to the YouTube channel GURU OF MCQS. **Schedule (Asia/Karachi, set by Rauf on 2027-01-02):
+Mon-Thu 4-6 PM (task fires 17:00), Fri 3-5 PM (fires 16:00), Sat 10 AM-12 (NO run: Friday's upload uses the same Windsor quota day, see below), Sun 10:00.**
+Windsor publishes immediately, so the upload happens at the start of the run; then build the next video.
 **Topic: Pakistan + International CURRENT AFFAIRS (no more English vocabulary).**
 **Alternate formats, one upload a day:** one day a LONG video (50 MCQs, ~14 min, 16:9), the next day a SHORT (4 MCQs, <60 s, vertical 9:16),
 then long again, and so on. Day 8 = long, Day 9 = short, Day 10 = long, ... (see state.json `day_kinds`, `next_kind_to_build`).
@@ -17,7 +19,7 @@ Vocabulary videos Day 1-7 are finished and already uploaded. Never upload more t
   Speko audio_synthesize (Urdu voice ur-PK-AsadNeural), ffmpeg/Pillow (installed). The shell cannot reach guruofmcqs.com: read it through Chrome.
 
 ## Step A: upload the queued video (lowest day in `queued_days`)
-1. Clone/pull the repo to /home/claude/guruofmcqs-videos, read state.json. If state shows an upload dated today (Karachi), do NOT upload.
+1. Clone/pull the repo to /home/claude/guruofmcqs-videos, read state.json. If state shows an upload dated today (Karachi) OR any upload since the last 13:00 Karachi quota reset, do NOT upload (Fri 16:00 and Sat morning share one quota day).
 2. Folder queue/dayN has video.mp4, video.srt, meta.json (+ thumb.jpg for long). Sanity check with ffprobe:
    long: duration 480-1000 s, 1920x1080; short: duration <= 61 s, 1080x1920; both: size < 95 MB, meta.json present. If a check fails: do NOT upload, tell Rauf.
 3. Windsor `youtube_upload_video`: account "228233", video_url = raw URL of queue/dayN/video.mp4, title/description/tags from meta.json,
